@@ -31,19 +31,73 @@
         "name": "Schematic1",
         "board": "04a6c9464331586c",
         "source": "",
-        "version": "1797582573497",
-        "updateTime": 1797582573497
+        "version": "1797584675389",
+        "updateTime": 1797584675389
       }
     },
     "sheets": {
       "a45d5400018dfd90": {
         "uuid": "a45d5400018dfd90",
-        "title": "P1",
+        "title": "01 主控与SWD",
         "schematic_uuid": "bd9a25b4a5a81720",
         "zIndex": 1,
         "source": "",
-        "version": "1797582573497",
-        "updateTime": 1797582573497
+        "version": "1797584675389",
+        "updateTime": 1797584675389
+      },
+      "f724e77d565a7056": {
+        "uuid": "f724e77d565a7056",
+        "title": "02 母线与电源",
+        "schematic_uuid": "bd9a25b4a5a81720",
+        "zIndex": 2,
+        "source": "",
+        "version": "1797584672481",
+        "updateTime": 1797584672481
+      },
+      "f832298f7c400ce0": {
+        "uuid": "f832298f7c400ce0",
+        "title": "03 栅极驱动",
+        "schematic_uuid": "bd9a25b4a5a81720",
+        "zIndex": 3,
+        "source": "",
+        "version": "1797584669625",
+        "updateTime": 1797584669625
+      },
+      "7bb7edf8c6339031": {
+        "uuid": "7bb7edf8c6339031",
+        "title": "04 三相功率桥",
+        "schematic_uuid": "bd9a25b4a5a81720",
+        "zIndex": 4,
+        "source": "",
+        "version": "1797584666726",
+        "updateTime": 1797584666726
+      },
+      "8da0fd13ef73c81b": {
+        "uuid": "8da0fd13ef73c81b",
+        "title": "05 电流与母线采样",
+        "schematic_uuid": "bd9a25b4a5a81720",
+        "zIndex": 5,
+        "source": "",
+        "version": "1797584663832",
+        "updateTime": 1797584663832
+      },
+      "dd6fbb460fe89f43": {
+        "uuid": "dd6fbb460fe89f43",
+        "title": "06 通信与编码器",
+        "schematic_uuid": "bd9a25b4a5a81720",
+        "zIndex": 6,
+        "source": "",
+        "version": "1797584660669",
+        "updateTime": 1797584660669
+      },
+      "c1cf24d80f149ef8": {
+        "uuid": "c1cf24d80f149ef8",
+        "title": "07 硬件过流保护",
+        "schematic_uuid": "bd9a25b4a5a81720",
+        "zIndex": 7,
+        "source": "",
+        "version": "1797584657982",
+        "updateTime": 1797584657982
       }
     },
     "pcbs": {
