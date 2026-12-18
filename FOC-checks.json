@@ -1,0 +1,436 @@
+[
+  {
+    "sheet": "01 主控与SWD",
+    "uuid": "a45d5400018dfd90",
+    "devices": 14,
+    "pins": 78,
+    "frames": 6,
+    "sha256": "616d9c4c4cf4359f16a988f9069bc7b3c4ef59d19c4f6b1e4faa11d38e8ad3d5",
+    "saved": true,
+    "reload": "passed",
+    "readback": "2026-12-18T09:05:17.2094521Z",
+    "drc": {
+      "passed": true,
+      "nativePassed": true,
+      "strict": true,
+      "fatal": 0,
+      "summary": {
+        "fatal": 0,
+        "error": 0,
+        "warn": 0,
+        "info": 0,
+        "unknown": 0,
+        "total": 0
+      },
+      "violations": [],
+      "countsAvailable": true,
+      "detailsAvailable": true
+    },
+    "bridgeCheck": {
+      "trees": 0,
+      "bridges": 0,
+      "orphans": 0,
+      "orphanFlags": 0,
+      "orphanTrees": 0,
+      "wireTreesTotal": 57
+    },
+    "supplementalCheck": {
+      "floatingPins": 0,
+      "componentsWithFloating": 0,
+      "geomNetMismatches": 0,
+      "netMarkerMismatches": 0,
+      "multiNetWires": 0,
+      "wireCrossings": 0,
+      "wireOverPins": 0,
+      "zeroLengthWires": 0,
+      "danglingWires": 0,
+      "duplicateNetMarkers": 0,
+      "titleblockOverlaps": 11,
+      "outOfSheet": 0,
+      "markerOverlaps": 0,
+      "missingPartitions": 0,
+      "redundantNetMarkers": 0,
+      "foldedNetLabels": 0,
+      "reversedNetFlags": 0,
+      "polarityConventionOutliers": 0,
+      "total": 11
+    },
+    "titleBlock": {
+      "visible": false,
+      "source": "none"
+    },
+    "keepouts": []
+  },
+  {
+    "sheet": "02 母线与电源",
+    "uuid": "f724e77d565a7056",
+    "devices": 16,
+    "pins": 38,
+    "frames": 4,
+    "sha256": "3808a8504583fed8b16cbfbf2177f4e2681e85403552aa61cd58a8ee7581d38e",
+    "saved": true,
+    "reload": "passed",
+    "readback": "2026-12-18T09:05:11.1419255Z",
+    "drc": {
+      "passed": true,
+      "nativePassed": true,
+      "strict": true,
+      "fatal": 0,
+      "summary": {
+        "fatal": 0,
+        "error": 0,
+        "warn": 0,
+        "info": 0,
+        "unknown": 0,
+        "total": 0
+      },
+      "violations": [],
+      "countsAvailable": true,
+      "detailsAvailable": true
+    },
+    "bridgeCheck": {
+      "trees": 0,
+      "bridges": 0,
+      "orphans": 0,
+      "orphanFlags": 0,
+      "orphanTrees": 0,
+      "wireTreesTotal": 31
+    },
+    "supplementalCheck": {
+      "floatingPins": 0,
+      "componentsWithFloating": 0,
+      "geomNetMismatches": 0,
+      "netMarkerMismatches": 0,
+      "multiNetWires": 0,
+      "wireCrossings": 0,
+      "wireOverPins": 0,
+      "zeroLengthWires": 0,
+      "danglingWires": 0,
+      "duplicateNetMarkers": 0,
+      "titleblockOverlaps": 9,
+      "outOfSheet": 0,
+      "markerOverlaps": 0,
+      "missingPartitions": 0,
+      "redundantNetMarkers": 0,
+      "foldedNetLabels": 0,
+      "reversedNetFlags": 0,
+      "polarityConventionOutliers": 0,
+      "total": 9
+    },
+    "titleBlock": {
+      "visible": false,
+      "source": "none"
+    },
+    "keepouts": []
+  },
+  {
+    "sheet": "03 栅极驱动",
+    "uuid": "f832298f7c400ce0",
+    "devices": 15,
+    "pins": 48,
+    "frames": 6,
+    "sha256": "a65ed3974886b2949b30c16a3e7044bc1648b8da221aa7d60756e80a199d4942",
+    "saved": true,
+    "reload": "passed",
+    "readback": "2026-12-18T09:05:05.0396719Z",
+    "drc": {
+      "passed": true,
+      "nativePassed": true,
+      "strict": true,
+      "fatal": 0,
+      "summary": {
+        "fatal": 0,
+        "error": 0,
+        "warn": 0,
+        "info": 0,
+        "unknown": 0,
+        "total": 0
+      },
+      "violations": [],
+      "countsAvailable": true,
+      "detailsAvailable": true
+    },
+    "bridgeCheck": {
+      "trees": 0,
+      "bridges": 0,
+      "orphans": 0,
+      "orphanFlags": 0,
+      "orphanTrees": 0,
+      "wireTreesTotal": 44
+    },
+    "supplementalCheck": {
+      "floatingPins": 0,
+      "componentsWithFloating": 0,
+      "geomNetMismatches": 0,
+      "netMarkerMismatches": 0,
+      "multiNetWires": 0,
+      "wireCrossings": 0,
+      "wireOverPins": 0,
+      "zeroLengthWires": 0,
+      "danglingWires": 0,
+      "duplicateNetMarkers": 0,
+      "titleblockOverlaps": 12,
+      "outOfSheet": 0,
+      "markerOverlaps": 0,
+      "missingPartitions": 0,
+      "redundantNetMarkers": 0,
+      "foldedNetLabels": 0,
+      "reversedNetFlags": 0,
+      "polarityConventionOutliers": 0,
+      "total": 12
+    },
+    "titleBlock": {
+      "visible": false,
+      "source": "none"
+    },
+    "keepouts": []
+  },
+  {
+    "sheet": "04 三相功率桥",
+    "uuid": "7bb7edf8c6339031",
+    "devices": 23,
+    "pins": 49,
+    "frames": 5,
+    "sha256": "9142bef7135e42fe43b36d94bfc624207a69569a482a4dbbec2eef3dfe194ce3",
+    "saved": true,
+    "reload": "passed",
+    "readback": "2026-12-18T09:04:58.717352Z",
+    "drc": {
+      "passed": true,
+      "nativePassed": true,
+      "strict": true,
+      "fatal": 0,
+      "summary": {
+        "fatal": 0,
+        "error": 0,
+        "warn": 0,
+        "info": 0,
+        "unknown": 0,
+        "total": 0
+      },
+      "violations": [],
+      "countsAvailable": true,
+      "detailsAvailable": true
+    },
+    "bridgeCheck": {
+      "trees": 0,
+      "bridges": 0,
+      "orphans": 0,
+      "orphanFlags": 0,
+      "orphanTrees": 0,
+      "wireTreesTotal": 23
+    },
+    "supplementalCheck": {
+      "floatingPins": 0,
+      "componentsWithFloating": 0,
+      "geomNetMismatches": 0,
+      "netMarkerMismatches": 0,
+      "multiNetWires": 0,
+      "wireCrossings": 0,
+      "wireOverPins": 0,
+      "zeroLengthWires": 0,
+      "danglingWires": 0,
+      "duplicateNetMarkers": 0,
+      "titleblockOverlaps": 3,
+      "outOfSheet": 0,
+      "markerOverlaps": 0,
+      "missingPartitions": 0,
+      "redundantNetMarkers": 0,
+      "foldedNetLabels": 0,
+      "reversedNetFlags": 0,
+      "polarityConventionOutliers": 0,
+      "total": 3
+    },
+    "titleBlock": {
+      "visible": false,
+      "source": "none"
+    },
+    "keepouts": []
+  },
+  {
+    "sheet": "05 电流与母线采样",
+    "uuid": "8da0fd13ef73c81b",
+    "devices": 16,
+    "pins": 43,
+    "frames": 5,
+    "sha256": "1bee0823a39e5b38f7532a2006aab1371b6df1cc2cb287cf581dbaf01e151389",
+    "saved": true,
+    "reload": "passed",
+    "readback": "2026-12-18T09:04:52.0843478Z",
+    "drc": {
+      "passed": true,
+      "nativePassed": true,
+      "strict": true,
+      "fatal": 0,
+      "summary": {
+        "fatal": 0,
+        "error": 0,
+        "warn": 0,
+        "info": 0,
+        "unknown": 0,
+        "total": 0
+      },
+      "violations": [],
+      "countsAvailable": true,
+      "detailsAvailable": true
+    },
+    "bridgeCheck": {
+      "trees": 0,
+      "bridges": 0,
+      "orphans": 0,
+      "orphanFlags": 0,
+      "orphanTrees": 0,
+      "wireTreesTotal": 33
+    },
+    "supplementalCheck": {
+      "floatingPins": 0,
+      "componentsWithFloating": 0,
+      "geomNetMismatches": 0,
+      "netMarkerMismatches": 0,
+      "multiNetWires": 0,
+      "wireCrossings": 0,
+      "wireOverPins": 0,
+      "zeroLengthWires": 0,
+      "danglingWires": 0,
+      "duplicateNetMarkers": 0,
+      "titleblockOverlaps": 11,
+      "outOfSheet": 0,
+      "markerOverlaps": 0,
+      "missingPartitions": 0,
+      "redundantNetMarkers": 0,
+      "foldedNetLabels": 0,
+      "reversedNetFlags": 0,
+      "polarityConventionOutliers": 0,
+      "total": 11
+    },
+    "titleBlock": {
+      "visible": false,
+      "source": "none"
+    },
+    "keepouts": []
+  },
+  {
+    "sheet": "06 通信与编码器",
+    "uuid": "dd6fbb460fe89f43",
+    "devices": 11,
+    "pins": 37,
+    "frames": 8,
+    "sha256": "c8ac73777ec8d29a4501f2c4fdf383fa1413a1ac06934c5dfd311ebfc3f73a7f",
+    "saved": true,
+    "reload": "passed",
+    "readback": "2026-12-18T09:04:45.8988136Z",
+    "drc": {
+      "passed": true,
+      "nativePassed": true,
+      "strict": true,
+      "fatal": 0,
+      "summary": {
+        "fatal": 0,
+        "error": 0,
+        "warn": 0,
+        "info": 0,
+        "unknown": 0,
+        "total": 0
+      },
+      "violations": [],
+      "countsAvailable": true,
+      "detailsAvailable": true
+    },
+    "bridgeCheck": {
+      "trees": 0,
+      "bridges": 0,
+      "orphans": 0,
+      "orphanFlags": 0,
+      "orphanTrees": 0,
+      "wireTreesTotal": 32
+    },
+    "supplementalCheck": {
+      "floatingPins": 0,
+      "componentsWithFloating": 0,
+      "geomNetMismatches": 0,
+      "netMarkerMismatches": 0,
+      "multiNetWires": 0,
+      "wireCrossings": 0,
+      "wireOverPins": 0,
+      "zeroLengthWires": 0,
+      "danglingWires": 0,
+      "duplicateNetMarkers": 0,
+      "titleblockOverlaps": 1,
+      "outOfSheet": 0,
+      "markerOverlaps": 0,
+      "missingPartitions": 0,
+      "redundantNetMarkers": 0,
+      "foldedNetLabels": 0,
+      "reversedNetFlags": 0,
+      "polarityConventionOutliers": 0,
+      "total": 1
+    },
+    "titleBlock": {
+      "visible": false,
+      "source": "none"
+    },
+    "keepouts": []
+  },
+  {
+    "sheet": "07 硬件过流保护",
+    "uuid": "c1cf24d80f149ef8",
+    "devices": 8,
+    "pins": 28,
+    "frames": 5,
+    "sha256": "c202e97aa8005a9b6edcbff4cda4dbf66a443fdea9931c5b491ac9bd9293143a",
+    "saved": true,
+    "reload": "passed",
+    "readback": "2026-12-18T09:04:39.8644477Z",
+    "drc": {
+      "passed": true,
+      "nativePassed": true,
+      "strict": true,
+      "fatal": 0,
+      "summary": {
+        "fatal": 0,
+        "error": 0,
+        "warn": 0,
+        "info": 0,
+        "unknown": 0,
+        "total": 0
+      },
+      "violations": [],
+      "countsAvailable": true,
+      "detailsAvailable": true
+    },
+    "bridgeCheck": {
+      "trees": 0,
+      "bridges": 0,
+      "orphans": 0,
+      "orphanFlags": 0,
+      "orphanTrees": 0,
+      "wireTreesTotal": 27
+    },
+    "supplementalCheck": {
+      "floatingPins": 0,
+      "componentsWithFloating": 0,
+      "geomNetMismatches": 0,
+      "netMarkerMismatches": 0,
+      "multiNetWires": 0,
+      "wireCrossings": 0,
+      "wireOverPins": 0,
+      "zeroLengthWires": 0,
+      "danglingWires": 0,
+      "duplicateNetMarkers": 0,
+      "titleblockOverlaps": 0,
+      "outOfSheet": 0,
+      "markerOverlaps": 0,
+      "missingPartitions": 0,
+      "redundantNetMarkers": 0,
+      "foldedNetLabels": 0,
+      "reversedNetFlags": 0,
+      "polarityConventionOutliers": 0,
+      "total": 0
+    },
+    "titleBlock": {
+      "visible": false,
+      "source": "none"
+    },
+    "keepouts": []
+  }
+]
