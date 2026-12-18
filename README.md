@@ -62,4 +62,4 @@
 
 2026-12-18 按立创商城页面价字段乘单板用量，35 种采购料、100 件，含 R62。34 种有价料合计 **38.5353 元**，另加 6 × IPD031N06L3 G 的询价。没有计入 PCB、运费、起订量、线束及磁铁。页面价可能是阶梯价，7 种料的页面库存字段为零，包含 U4、U8、R41/R42，详见 BOM。未确认实际可购性。[主控](https://item.szlcsc.com/23141525.html) 8.21 元、[编码器](https://item.szlcsc.com/3452683.html) 10.87 元、[XT30](https://item.szlcsc.com/3596557.html) 2.13 元，三项已达 21.21 元。保留指定主控和接插件时，20 元目标需要重新询价并评估更低价四线 SPI 编码器与 MOS，不应通过降低耐压或删除保护来凑预算。
 
-专业版 4.1.128、EasyEDA Agent 1.14.0。对每页执行 sch save、doc reload、sch list、sch bridge-check、sch check、sch drc --strict 并重新导出。逐脚比对 321 脚，302 个有网连接、19 个明确 NC，共 58 网，无单端网。所有符号脚号集合与工程内封装焊盘号集合一致。严格原生 DRC 0 错 0 警告。辅助 sch check 的 47 项仅来自前六页默认右下角图签区域，原生图签已关闭，实际使用顶部自定义页眉，sheet-geometry 回读无保留区。恢复默认图签前需重排。保存重载、图面和连接检查均不代替电气测试。
+专业版 4.1.128、EasyEDA Agent 1.14.0。对每页执行 sch save、doc reload、sch list、sch bridge-check、sch check、sch drc --strict 并重新导出。逐脚比对 321 脚，302 个有网连接、19 个明确 NC，共 58 网，无单端网。所有符号脚号集合与工程内封装焊盘号集合一致。严格原生 DRC 0 错 0 警告。辅助 sch check 对前六页在 A4 右下角固定预留区报告 47 项 titleblock-overlap，具体对象与摘要在 FOC-checks.json 和 .work/check1.json～check7.json。原生图签已隐藏，sheet-geometry 回读确认实际没有保留区；这些提示来自检查器固定的图签区域，与当前图面不同步。所有页面均无越界、短路、悬空脚或布线几何错误。恢复显示原生图签前需重排。保存重载、图面和连接检查均不代替电气测试。
