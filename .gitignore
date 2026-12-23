@@ -1,2 +1,21 @@
+# Local agent / EDA temporary workspaces
 .work/
 .easyeda/
+
+# EasyEDA auto-backups & redundant source archives
+*_backup/
+*-source.zip
+
+# Scratch DRC / inspection artifacts
+PCB1-DRC*.csv
+PCB1-junctions.png
+power-view.png
+route-inspect.png
+
+# OS / Python / temp files
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+*.tmp
+*.bak

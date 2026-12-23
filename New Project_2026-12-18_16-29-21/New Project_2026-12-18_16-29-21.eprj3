@@ -31,8 +31,8 @@
         "name": "Schematic1",
         "board": "04a6c9464331586c",
         "source": "",
-        "version": "1797606280796",
-        "updateTime": 1797606280796
+        "version": "1797907295913",
+        "updateTime": 1797907295913
       }
     },
     "sheets": {
@@ -42,35 +42,8 @@
         "schematic_uuid": "bd9a25b4a5a81720",
         "zIndex": 1,
         "source": "",
-        "version": "1797584675389",
-        "updateTime": 1797584675389
-      },
-      "f724e77d565a7056": {
-        "uuid": "f724e77d565a7056",
-        "title": "02 母线与电源",
-        "schematic_uuid": "bd9a25b4a5a81720",
-        "zIndex": 2,
-        "source": "",
-        "version": "1797606280796",
-        "updateTime": 1797606280796
-      },
-      "f832298f7c400ce0": {
-        "uuid": "f832298f7c400ce0",
-        "title": "03 栅极驱动",
-        "schematic_uuid": "bd9a25b4a5a81720",
-        "zIndex": 3,
-        "source": "",
-        "version": "1797588830847",
-        "updateTime": 1797588830847
-      },
-      "7bb7edf8c6339031": {
-        "uuid": "7bb7edf8c6339031",
-        "title": "04 三相功率桥",
-        "schematic_uuid": "bd9a25b4a5a81720",
-        "zIndex": 4,
-        "source": "",
-        "version": "1797584666726",
-        "updateTime": 1797584666726
+        "version": "1797822250199",
+        "updateTime": 1797822250199
       },
       "8da0fd13ef73c81b": {
         "uuid": "8da0fd13ef73c81b",
@@ -78,8 +51,8 @@
         "schematic_uuid": "bd9a25b4a5a81720",
         "zIndex": 5,
         "source": "",
-        "version": "1797584663832",
-        "updateTime": 1797584663832
+        "version": "1797822258180",
+        "updateTime": 1797822258180
       },
       "dd6fbb460fe89f43": {
         "uuid": "dd6fbb460fe89f43",
@@ -87,8 +60,35 @@
         "schematic_uuid": "bd9a25b4a5a81720",
         "zIndex": 6,
         "source": "",
-        "version": "1797584660669",
-        "updateTime": 1797584660669
+        "version": "1797822275311",
+        "updateTime": 1797822275311
+      },
+      "f724e77d565a7056": {
+        "uuid": "f724e77d565a7056",
+        "title": "02 母线与电源",
+        "schematic_uuid": "bd9a25b4a5a81720",
+        "zIndex": 2,
+        "source": "",
+        "version": "1797823129257",
+        "updateTime": 1797823129257
+      },
+      "7bb7edf8c6339031": {
+        "uuid": "7bb7edf8c6339031",
+        "title": "04 三相功率桥",
+        "schematic_uuid": "bd9a25b4a5a81720",
+        "zIndex": 4,
+        "source": "",
+        "version": "1797907295913",
+        "updateTime": 1797907295913
+      },
+      "f832298f7c400ce0": {
+        "uuid": "f832298f7c400ce0",
+        "title": "03 栅极驱动",
+        "schematic_uuid": "bd9a25b4a5a81720",
+        "zIndex": 3,
+        "source": "",
+        "version": "1797838468868",
+        "updateTime": 1797838468868
       },
       "c1cf24d80f149ef8": {
         "uuid": "c1cf24d80f149ef8",
@@ -96,8 +96,8 @@
         "schematic_uuid": "bd9a25b4a5a81720",
         "zIndex": 7,
         "source": "",
-        "version": "1797584657982",
-        "updateTime": 1797584657982
+        "version": "1797841983268",
+        "updateTime": 1797841983268
       }
     },
     "pcbs": {
@@ -107,8 +107,8 @@
         "board": "04a6c9464331586c",
         "parent_uuid": "",
         "source": "",
-        "version": "1797608670758",
-        "updateTime": 1797608670758
+        "version": "1797925314806",
+        "updateTime": 1797925314806
       }
     },
     "panels": {

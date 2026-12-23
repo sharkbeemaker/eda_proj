@@ -1,0 +1,6430 @@
+{
+ "board": "0f8381990a181abc156d20ccf4be98bf0f70ae5f4a749f53f41e7cb3c0aaad19",
+ "captureTime": "2026-12-22T07:42:02.8002623Z",
+ "fileSHA256": "6a493eff084f80f1f587a3621bc4f26916112fda87c6ef3342d3dfc1a1e40b95",
+ "pcbComponents": 115,
+ "bomQty": 112,
+ "pinCount": 367,
+ "tracks": 740,
+ "viaCount": 368,
+ "viaMil": [
+  12,
+  20
+ ],
+ "viasByNet": {
+  "GND": 174,
+  "VDRV": 7,
+  "3V3": 18,
+  "U": 23,
+  "V": 24,
+  "W": 25,
+  "GUH": 1,
+  "GVH": 1,
+  "GWH": 1,
+  "SU": 2,
+  "HOU": 2,
+  "HOV": 2,
+  "HOW": 2,
+  "LOU": 2,
+  "LOV": 2,
+  "LOW": 2,
+  "NRST": 2,
+  "UH": 3,
+  "VH": 2,
+  "WH": 3,
+  "WL": 2,
+  "VL": 2,
+  "UL": 3,
+  "MISO": 2,
+  "SCK": 2,
+  "CS": 2,
+  "SWDIO": 2,
+  "SWCLK": 2,
+  "DIR": 1,
+  "TX": 2,
+  "RX": 2,
+  "IA": 2,
+  "IB": 3,
+  "VMON": 1,
+  "LO": 2,
+  "HI": 2,
+  "BRK": 4,
+  "VREF": 3,
+  "AIA": 2,
+  "AIB": 2,
+  "A485": 2,
+  "B485": 2,
+  "VBUS": 23
+ },
+ "phasePower": {
+  "U": {
+   "powerVias": 22,
+   "terminalVias": 9,
+   "sourcePadGapMm": 0.8852
+  },
+  "V": {
+   "powerVias": 23,
+   "terminalVias": 9,
+   "sourcePadGapMm": 1.9063
+  },
+  "W": {
+   "powerVias": 24,
+   "terminalVias": 9,
+   "sourcePadGapMm": 0.8852
+  }
+ },
+ "minSameLayerPadGapMm": [
+  0.2285999999999988,
+  "U1.33",
+  "U1.32"
+ ],
+ "lockedComponentKeepouts": 10,
+ "groundSensePourExclusions": 2,
+ "padsOverlapping": 0,
+ "stage": "prototype-review",
+ "readyForFabrication": false,
+ "manufacturingChecks": [
+  "POFV 0.3048/0.508 mm",
+  "review paste and mask, mounting cutouts and 6-layer CAM",
+  "no prototype measurements"
+ ],
+ "outlineUnchanged": true,
+ "ringSilk": {
+  "layers": [
+   3,
+   4
+  ],
+  "count": 8,
+  "diameterMm": [
+   3.8,
+   4.2
+  ],
+  "centersMm": [
+   [
+    12.37436867076458,
+    12.37436867076458
+   ],
+   [
+    12.37436867076458,
+    -12.37436867076458
+   ],
+   [
+    -12.37436867076458,
+    12.37436867076458
+   ],
+   [
+    -12.37436867076458,
+    -12.37436867076458
+   ]
+  ]
+ },
+ "minHoleRadiusMm": [
+  3.0557742261365557,
+  "C22"
+ ],
+ "minJ2GapMm": [
+  1.14271806,
+  "R62"
+ ],
+ "planeL2": {
+  "connectedMainPolygons": 1,
+  "net": "GND",
+  "traces": 0,
+  "gndViasOnPlane": 174,
+  "mainPolygonAreaMm2": 1045.91
+ },
+ "reloadVerified": true,
+ "pcbDrc": {
+  "passed": true,
+  "total": 0,
+  "counts": {},
+  "violations": [],
+  "nativeResult": {
+   "passed": true,
+   "violations": []
+  }
+ },
+ "independentCopperGraph": {
+  "method": "Readback polygons including materialized pours, sampled arcs, via disks, polygon MOS pads, approximate rectangular SMD envelopes. Does not model solder mask or current density.",
+  "shorts": [],
+  "splitNets": {},
+  "nets": {
+   "GND": [
+    [
+     "C1.2",
+     "C10.1",
+     "C11.2",
+     "C2.2",
+     "C21.2",
+     "C22.2",
+     "C23.2",
+     "C24.2",
+     "C26.2",
+     "C27.2",
+     "C28.2",
+     "C29.2",
+     "C3.2",
+     "C31.2",
+     "C33.2",
+     "C34.2",
+     "C35.2",
+     "C36.2",
+     "C37.2",
+     "C4.2",
+     "C5.2",
+     "C51.2",
+     "C52.2",
+     "C53.1",
+     "C54.1",
+     "C55.2",
+     "C56.2",
+     "C57.2",
+     "C6.2",
+     "C61.2",
+     "C62.2",
+     "C63.2",
+     "C7.1",
+     "C71.2",
+     "C72.2",
+     "C73.2",
+     "C8.2",
+     "C9.2",
+     "D1.2",
+     "D6.3",
+     "J1.4",
+     "J1.5",
+     "J1.6",
+     "J2.3",
+     "Q6.1",
+     "Q6.2",
+     "Q6.3",
+     "R1.2",
+     "R22.2",
+     "R24.2",
+     "R30.2",
+     "R31.2",
+     "R32.2",
+     "R33.2",
+     "R34.2",
+     "R35.2",
+     "R41.2",
+     "R42.2",
+     "R54.2",
+     "R56.2",
+     "R58.2",
+     "R61.1",
+     "R73.2",
+     "U1.23",
+     "U1.47",
+     "U1.8",
+     "U10.12",
+     "U2.1",
+     "U2.9",
+     "U3.1",
+     "U3.4",
+     "U3.5",
+     "U3.9",
+     "U4.8",
+     "U5.2",
+     "U5.4",
+     "U6.2",
+     "U6.4",
+     "U7.5",
+     "U8.8",
+     "U9.2",
+     "Y1.2",
+     "Y1.4"
+    ]
+   ],
+   "3V3": [
+    [
+     "C1.1",
+     "C2.1",
+     "C28.1",
+     "C29.1",
+     "C3.1",
+     "C4.1",
+     "C5.1",
+     "C51.1",
+     "C52.1",
+     "C56.1",
+     "C6.1",
+     "C61.1",
+     "C62.1",
+     "C63.1",
+     "J1.1",
+     "L2.2",
+     "R2.1",
+     "R57.1",
+     "R63.1",
+     "R71.1",
+     "R74.1",
+     "U1.1",
+     "U1.24",
+     "U1.48",
+     "U1.9",
+     "U3.6",
+     "U5.6",
+     "U6.6",
+     "U7.8",
+     "U8.2",
+     "U8.4",
+     "U9.5"
+    ]
+   ],
+   "VDRV": [
+    [
+     "C10.2",
+     "C11.1",
+     "C26.1",
+     "C27.1",
+     "C30.2",
+     "C37.1",
+     "C71.1",
+     "D3.2",
+     "D4.2",
+     "D5.2",
+     "L1.2",
+     "R21.1",
+     "U10.3",
+     "U3.2",
+     "U3.3",
+     "U4.7"
+    ]
+   ],
+   "BSU": [
+    [
+     "C12.2",
+     "D3.1",
+     "U4.14"
+    ]
+   ],
+   "BSV": [
+    [
+     "C13.2",
+     "D4.1",
+     "U4.17"
+    ]
+   ],
+   "BSW": [
+    [
+     "C14.2",
+     "D5.1",
+     "U4.20"
+    ]
+   ],
+   "B485": [
+    [
+     "D6.2",
+     "J2.2",
+     "R62.2",
+     "U7.7"
+    ]
+   ],
+   "A485": [
+    [
+     "D6.1",
+     "J2.1",
+     "R62.1",
+     "U7.6"
+    ]
+   ],
+   "SWCLK": [
+    [
+     "J1.3",
+     "U1.37"
+    ]
+   ],
+   "SWDIO": [
+    [
+     "J1.2",
+     "U1.34"
+    ]
+   ],
+   "VBUS": [
+    [
+     "C21.1",
+     "C22.1",
+     "C23.1",
+     "C24.1",
+     "C33.1",
+     "C34.1",
+     "C35.1",
+     "C36.1",
+     "D1.1",
+     "J2.4",
+     "Q1.5",
+     "Q3.5",
+     "Q5.5",
+     "R23.1",
+     "R25.1",
+     "R55.1",
+     "U2.2"
+    ]
+   ],
+   "SU": [
+    [
+     "Q2.1",
+     "Q2.2",
+     "Q2.3",
+     "R41.1",
+     "R50.2",
+     "U5.3"
+    ]
+   ],
+   "SV": [
+    [
+     "Q4.1",
+     "Q4.2",
+     "Q4.3",
+     "R42.1",
+     "R52.2",
+     "U6.3"
+    ]
+   ],
+   "U": [
+    [
+     "C12.1",
+     "Q1.1",
+     "Q1.2",
+     "Q1.3",
+     "Q2.5",
+     "R49.2",
+     "TP1.1",
+     "U4.12"
+    ]
+   ],
+   "V": [
+    [
+     "C13.1",
+     "Q3.1",
+     "Q3.2",
+     "Q3.3",
+     "Q4.5",
+     "R51.2",
+     "TP2.1",
+     "U4.15"
+    ]
+   ],
+   "W": [
+    [
+     "C14.1",
+     "Q5.1",
+     "Q5.2",
+     "Q5.3",
+     "Q6.5",
+     "R53.2",
+     "TP3.1",
+     "U4.18"
+    ]
+   ],
+   "XI": [
+    [
+     "C7.2",
+     "U1.5",
+     "Y1.1"
+    ]
+   ],
+   "XO": [
+    [
+     "C8.1",
+     "U1.6",
+     "Y1.3"
+    ]
+   ],
+   "NRST": [
+    [
+     "C9.1",
+     "R2.2",
+     "U1.7"
+    ]
+   ],
+   "IA": [
+    [
+     "C53.2",
+     "R59.1",
+     "U1.10",
+     "U10.5",
+     "U10.6"
+    ]
+   ],
+   "IB": [
+    [
+     "C54.2",
+     "R60.1",
+     "U1.11",
+     "U10.11",
+     "U10.8"
+    ]
+   ],
+   "TX": [
+    [
+     "U1.12",
+     "U7.4"
+    ]
+   ],
+   "RX": [
+    [
+     "U1.13",
+     "U7.1"
+    ]
+   ],
+   "CS": [
+    [
+     "R63.2",
+     "U1.14",
+     "U8.1"
+    ]
+   ],
+   "SCK": [
+    [
+     "R64.2",
+     "U1.15"
+    ]
+   ],
+   "MISO": [
+    [
+     "U1.16",
+     "U8.6"
+    ]
+   ],
+   "MOSI": [
+    [
+     "U1.17",
+     "U8.5"
+    ]
+   ],
+   "VMON": [
+    [
+     "C57.1",
+     "R55.2",
+     "R56.1",
+     "U1.18"
+    ]
+   ],
+   "DIR": [
+    [
+     "R61.2",
+     "U1.19",
+     "U7.2",
+     "U7.3"
+    ]
+   ],
+   "BRK": [
+    [
+     "R74.2",
+     "U1.25",
+     "U10.1",
+     "U10.13",
+     "U10.14",
+     "U10.2"
+    ]
+   ],
+   "UL": [
+    [
+     "R33.1",
+     "U1.26",
+     "U4.6"
+    ]
+   ],
+   "VL": [
+    [
+     "R34.1",
+     "U1.27",
+     "U4.5"
+    ]
+   ],
+   "WL": [
+    [
+     "R35.1",
+     "U1.28",
+     "U4.4"
+    ]
+   ],
+   "UH": [
+    [
+     "R30.1",
+     "U1.29",
+     "U4.3"
+    ]
+   ],
+   "VH": [
+    [
+     "R31.1",
+     "U1.30",
+     "U4.2"
+    ]
+   ],
+   "WH": [
+    [
+     "R32.1",
+     "U1.31",
+     "U4.1"
+    ]
+   ],
+   "BOOT": [
+    [
+     "R1.1",
+     "U1.44"
+    ]
+   ],
+   "VREF": [
+    [
+     "U5.5",
+     "U6.5",
+     "U9.1",
+     "U9.4"
+    ]
+   ],
+   "AIA": [
+    [
+     "R59.2",
+     "U5.1"
+    ]
+   ],
+   "AIB": [
+    [
+     "R60.2",
+     "U6.1"
+    ]
+   ],
+   "CLK": [
+    [
+     "R64.1",
+     "U8.7"
+    ]
+   ],
+   "MID": [
+    [
+     "C55.1",
+     "R57.2",
+     "R58.1",
+     "U9.3"
+    ]
+   ],
+   "HI": [
+    [
+     "C72.1",
+     "R71.2",
+     "R72.1",
+     "U10.7",
+     "U10.9"
+    ]
+   ],
+   "LO": [
+    [
+     "C73.1",
+     "R72.2",
+     "R73.1",
+     "U10.10",
+     "U10.4"
+    ]
+   ],
+   "FB_NODE": [
+    [
+     "C25.2",
+     "R21.2",
+     "R22.1",
+     "U2.5"
+    ]
+   ],
+   "FB_RIPPLE": [
+    [
+     "C25.1",
+     "C30.1",
+     "R26.2"
+    ]
+   ],
+   "VCC_BYPASS": [
+    [
+     "C31.1",
+     "U2.6"
+    ]
+   ],
+   "SW": [
+    [
+     "C32.2",
+     "L1.1",
+     "R26.1",
+     "U2.8"
+    ]
+   ],
+   "BST_CAP": [
+    [
+     "C32.1",
+     "U2.7"
+    ]
+   ],
+   "RON_SET": [
+    [
+     "R25.2",
+     "U2.4"
+    ]
+   ],
+   "UVLO_SENSE": [
+    [
+     "R23.2",
+     "R24.1",
+     "U2.3"
+    ]
+   ],
+   "SW_3V3": [
+    [
+     "L2.1",
+     "U3.7"
+    ]
+   ],
+   "GUH": [
+    [
+     "Q1.4",
+     "R43.2",
+     "R49.1"
+    ]
+   ],
+   "GUL": [
+    [
+     "Q2.4",
+     "R44.2",
+     "R50.1"
+    ]
+   ],
+   "GVH": [
+    [
+     "Q3.4",
+     "R45.2",
+     "R51.1"
+    ]
+   ],
+   "GVL": [
+    [
+     "Q4.4",
+     "R46.2",
+     "R52.1"
+    ]
+   ],
+   "GWH": [
+    [
+     "Q5.4",
+     "R47.2",
+     "R53.1"
+    ]
+   ],
+   "GWL": [
+    [
+     "Q6.4",
+     "R48.2",
+     "R54.1"
+    ]
+   ],
+   "HOU": [
+    [
+     "R43.1",
+     "U4.13"
+    ]
+   ],
+   "LOU": [
+    [
+     "R44.1",
+     "U4.9"
+    ]
+   ],
+   "HOV": [
+    [
+     "R45.1",
+     "U4.16"
+    ]
+   ],
+   "LOV": [
+    [
+     "R46.1",
+     "U4.10"
+    ]
+   ],
+   "HOW": [
+    [
+     "R47.1",
+     "U4.19"
+    ]
+   ],
+   "LOW": [
+    [
+     "R48.1",
+     "U4.11"
+    ]
+   ]
+  }
+ },
+ "schematic": [
+  {
+   "sheet": "1",
+   "nativeStrictPassed": true,
+   "bridgePassed": true,
+   "auxiliaryPassed": false,
+   "auxiliaryFindings": [
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "designator": "C6",
+     "primitiveId": "0c4d1c48e116f0e4",
+     "message": "C6(part) \u4fb5\u5165\u6807\u9898\u680f keep-out\uff08\u91cd\u53e0 21.00\u00d717.00\uff09\u2014 \u79fb\u51fa\u56fe\u7b7e\u533a\u6216\u6362\u8fde\u7ebf\u65b9\u5411",
+     "componentType": "part",
+     "bbox": {
+      "minX": 494.5,
+      "minY": 91.5,
+      "maxX": 515.5,
+      "maxY": 108.5
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     },
+     "overlapX": 21,
+     "overlapY": 17
+    },
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "designator": "C3",
+     "primitiveId": "1b23f9b71aa52018",
+     "message": "C3(part) \u4fb5\u5165\u6807\u9898\u680f keep-out\uff08\u91cd\u53e0 21.00\u00d717.00\uff09\u2014 \u79fb\u51fa\u56fe\u7b7e\u533a\u6216\u6362\u8fde\u7ebf\u65b9\u5411",
+     "componentType": "part",
+     "bbox": {
+      "minX": 494.5,
+      "minY": 171.5,
+      "maxX": 515.5,
+      "maxY": 188.5
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     },
+     "overlapX": 21,
+     "overlapY": 17
+    },
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "designator": "R2",
+     "primitiveId": "8576846a5a8e22f9",
+     "message": "R2(part) \u4fb5\u5165\u6807\u9898\u680f keep-out\uff08\u91cd\u53e0 21.00\u00d79.00\uff09\u2014 \u79fb\u51fa\u56fe\u7b7e\u533a\u6216\u6362\u8fde\u7ebf\u65b9\u5411",
+     "componentType": "part",
+     "bbox": {
+      "minX": 744.5,
+      "minY": 150.5,
+      "maxX": 765.5,
+      "maxY": 159.5
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     },
+     "overlapX": 21,
+     "overlapY": 9
+    },
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "designator": "C9",
+     "primitiveId": "94c8907501c6e462",
+     "message": "C9(part) \u4fb5\u5165\u6807\u9898\u680f keep-out\uff08\u91cd\u53e0 21.00\u00d717.00\uff09\u2014 \u79fb\u51fa\u56fe\u7b7e\u533a\u6216\u6362\u8fde\u7ebf\u65b9\u5411",
+     "componentType": "part",
+     "bbox": {
+      "minX": 959.5,
+      "minY": 146.5,
+      "maxX": 980.5,
+      "maxY": 163.5
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     },
+     "overlapX": 21,
+     "overlapY": 17
+    },
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "wirePrimitiveId": "73ba061ae6843e01",
+     "message": "\u5bfc\u7ebf 73ba061ae6843e01 \u7a7f\u8fc7\u6807\u9898\u680f keep-out\uff08\u7ebf\u6bb5 (950,155)\u2192(775,155)\uff09\u2014 \u6539\u8d70\u7ebf\u6216\u632a\u5f00\u6240\u8fde\u5668\u4ef6",
+     "at": {
+      "x": 950,
+      "y": 155
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     }
+    },
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "wirePrimitiveId": "677997643a7e2234",
+     "message": "\u5bfc\u7ebf 677997643a7e2234 \u7a7f\u8fc7\u6807\u9898\u680f keep-out\uff08\u7ebf\u6bb5 (575,180)\u2192(525,180)\uff09\u2014 \u6539\u8d70\u7ebf\u6216\u632a\u5f00\u6240\u8fde\u5668\u4ef6",
+     "at": {
+      "x": 575,
+      "y": 180
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     }
+    },
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "wirePrimitiveId": "83ac4ae0d4df20b9",
+     "message": "\u5bfc\u7ebf 83ac4ae0d4df20b9 \u7a7f\u8fc7\u6807\u9898\u680f keep-out\uff08\u7ebf\u6bb5 (435,180)\u2192(485,180)\uff09\u2014 \u6539\u8d70\u7ebf\u6216\u632a\u5f00\u6240\u8fde\u5668\u4ef6",
+     "at": {
+      "x": 435,
+      "y": 180
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     }
+    },
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "wirePrimitiveId": "080878a403332966",
+     "message": "\u5bfc\u7ebf 080878a403332966 \u7a7f\u8fc7\u6807\u9898\u680f keep-out\uff08\u7ebf\u6bb5 (575,100)\u2192(525,100)\uff09\u2014 \u6539\u8d70\u7ebf\u6216\u632a\u5f00\u6240\u8fde\u5668\u4ef6",
+     "at": {
+      "x": 575,
+      "y": 100
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     }
+    },
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "wirePrimitiveId": "ec008a7e6a614ff0",
+     "message": "\u5bfc\u7ebf ec008a7e6a614ff0 \u7a7f\u8fc7\u6807\u9898\u680f keep-out\uff08\u7ebf\u6bb5 (435,100)\u2192(485,100)\uff09\u2014 \u6539\u8d70\u7ebf\u6216\u632a\u5f00\u6240\u8fde\u5668\u4ef6",
+     "at": {
+      "x": 435,
+      "y": 100
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     }
+    },
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "wirePrimitiveId": "54887f23eaa43dcd",
+     "message": "\u5bfc\u7ebf 54887f23eaa43dcd \u7a7f\u8fc7\u6807\u9898\u680f keep-out\uff08\u7ebf\u6bb5 (1040,155)\u2192(990,155)\uff09\u2014 \u6539\u8d70\u7ebf\u6216\u632a\u5f00\u6240\u8fde\u5668\u4ef6",
+     "at": {
+      "x": 1040,
+      "y": 155
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     }
+    },
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "wirePrimitiveId": "2993fb7f9e03e36f",
+     "message": "\u5bfc\u7ebf 2993fb7f9e03e36f \u7a7f\u8fc7\u6807\u9898\u680f keep-out\uff08\u7ebf\u6bb5 (685,155)\u2192(735,155)\uff09\u2014 \u6539\u8d70\u7ebf\u6216\u632a\u5f00\u6240\u8fde\u5668\u4ef6",
+     "at": {
+      "x": 685,
+      "y": 155
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     }
+    }
+   ]
+  },
+  {
+   "sheet": "2",
+   "nativeStrictPassed": true,
+   "bridgePassed": true,
+   "auxiliaryPassed": false,
+   "auxiliaryFindings": [
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "designator": "C28",
+     "primitiveId": "17dd3440a44c40eb",
+     "message": "C28(part) \u4fb5\u5165\u6807\u9898\u680f keep-out\uff08\u91cd\u53e0 17.00\u00d721.00\uff09\u2014 \u79fb\u51fa\u56fe\u7b7e\u533a\u6216\u6362\u8fde\u7ebf\u65b9\u5411",
+     "componentType": "part",
+     "bbox": {
+      "minX": 666.5,
+      "minY": 144.5,
+      "maxX": 683.5,
+      "maxY": 165.5
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     },
+     "overlapX": 17,
+     "overlapY": 21
+    },
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "designator": "C29",
+     "primitiveId": "503cc62f5e7139d3",
+     "message": "C29(part) \u4fb5\u5165\u6807\u9898\u680f keep-out\uff08\u91cd\u53e0 17.00\u00d721.00\uff09\u2014 \u79fb\u51fa\u56fe\u7b7e\u533a\u6216\u6362\u8fde\u7ebf\u65b9\u5411",
+     "componentType": "part",
+     "bbox": {
+      "minX": 831.5,
+      "minY": 144.5,
+      "maxX": 848.5,
+      "maxY": 165.5
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     },
+     "overlapX": 17,
+     "overlapY": 21
+    },
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "wirePrimitiveId": "3d44053b957cc6c8",
+     "message": "\u5bfc\u7ebf 3d44053b957cc6c8 \u7a7f\u8fc7\u6807\u9898\u680f keep-out\uff08\u7ebf\u6bb5 (840,175)\u2192(840,205)\uff09\u2014 \u6539\u8d70\u7ebf\u6216\u632a\u5f00\u6240\u8fde\u5668\u4ef6",
+     "at": {
+      "x": 840,
+      "y": 175
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     }
+    },
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "wirePrimitiveId": "bfa21ef9e946073e",
+     "message": "\u5bfc\u7ebf bfa21ef9e946073e \u7a7f\u8fc7\u6807\u9898\u680f keep-out\uff08\u7ebf\u6bb5 (675,100)\u2192(675,135)\uff09\u2014 \u6539\u8d70\u7ebf\u6216\u632a\u5f00\u6240\u8fde\u5668\u4ef6",
+     "at": {
+      "x": 675,
+      "y": 100
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     }
+    },
+    {
+     "type": "missing-partition",
+     "level": "warn",
+     "count": 6,
+     "message": "10 \u4e2a\u529f\u80fd\u6a21\u5757\u53ea\u753b\u4e0a 4 \u4e2a\u5206\u533a\u6846,\u8fd8\u7f3a 6 \u4e2a \u2014\u2014 \u91cd\u8dd1 `sch zone-draw --mode partition`(\u5b83\u53ea\u8865\u7f3a\u7684\u90a3\u51e0\u4e2a);\u82e5\u88ab\u62d2,\u5148 `sch zone-plan` \u770b\u9010\u6761 \u2717 \u70b9\u540d\u662f\u54ea\u4e24\u4e2a\u533a\u9876\u4f4f\u3001\u5dee\u591a\u5c11,\u7167\u5b83\u7ed9\u7684 `sch zone move` \u632a\u5b8c\u518d\u753b\u3002\u26a0 \u753b\u6846\u4f1a**\u90e8\u5206\u5931\u8d25**(\u5e73\u53f0 text create \u5076\u53d1\u8fd4\u56de undefined),\u6240\u4ee5\u753b\u5b8c\u5fc5\u987b\u56de\u8bfb\u590d\u6838,\u522b\u53ea\u770b\u9000\u51fa\u7801"
+    },
+    {
+     "type": "peripheral-not-direct",
+     "level": "warn",
+     "designator": "C21",
+     "message": "\u6a21\u5757 VBUS-bank-row1(\u6838\u5fc3 C21,\u5916\u56f4 C22,C23,C24)\u6ca1\u6709\u5168\u90e8\u7528\u5b9e\u9645\u5bfc\u7ebf\u63a5\u5230\u6838\u5fc3: peripheral-direct-missing: module VBUS-bank-row1 peripherals [C22 (C22) C23 (C23) C24 (C24)] have no non-ground physical wire path to their declared core; common ground and same-name labels cannot replace dedicated peripheral connections \u2014 \u540c\u540d\u6807\u7b7e\u4e0d\u7b97\u76f4\u8fde;\u6309 auto-layout-sop \u00a72 \u8d70 `sch lib-layout` \u2192 `sch compose --preserve-instances` \u91cd\u5efa"
+    },
+    {
+     "type": "peripheral-not-direct",
+     "level": "warn",
+     "designator": "C31",
+     "message": "\u6a21\u5757 LM5017-decoupling(\u6838\u5fc3 C31,\u5916\u56f4 C32)\u6ca1\u6709\u5168\u90e8\u7528\u5b9e\u9645\u5bfc\u7ebf\u63a5\u5230\u6838\u5fc3: peripheral-direct-missing: module LM5017-decoupling peripherals [C32 (C32)] have no non-ground physical wire path to their declared core; common ground and same-name labels cannot replace dedicated peripheral connections \u2014 \u540c\u540d\u6807\u7b7e\u4e0d\u7b97\u76f4\u8fde;\u6309 auto-layout-sop \u00a72 \u8d70 `sch lib-layout` \u2192 `sch compose --preserve-instances` \u91cd\u5efa"
+    }
+   ]
+  },
+  {
+   "sheet": "3",
+   "nativeStrictPassed": true,
+   "bridgePassed": true,
+   "auxiliaryPassed": false,
+   "auxiliaryFindings": [
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "designator": "R34",
+     "primitiveId": "20a3811022c7cc6d",
+     "message": "R34(part) \u4fb5\u5165\u6807\u9898\u680f keep-out\uff08\u91cd\u53e0 21.00\u00d79.00\uff09\u2014 \u79fb\u51fa\u56fe\u7b7e\u533a\u6216\u6362\u8fde\u7ebf\u65b9\u5411",
+     "componentType": "part",
+     "bbox": {
+      "minX": 834.5,
+      "minY": 135.5,
+      "maxX": 855.5,
+      "maxY": 144.5
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     },
+     "overlapX": 21,
+     "overlapY": 9
+    },
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "designator": "R35",
+     "primitiveId": "48c1680246bdc1af",
+     "message": "R35(part) \u4fb5\u5165\u6807\u9898\u680f keep-out\uff08\u91cd\u53e0 21.00\u00d79.00\uff09\u2014 \u79fb\u51fa\u56fe\u7b7e\u533a\u6216\u6362\u8fde\u7ebf\u65b9\u5411",
+     "componentType": "part",
+     "bbox": {
+      "minX": 1009.5,
+      "minY": 135.5,
+      "maxX": 1030.5,
+      "maxY": 144.5
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     },
+     "overlapX": 21,
+     "overlapY": 9
+    },
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "designator": "R32",
+     "primitiveId": "922a3506515ebbca",
+     "message": "R32(part) \u4fb5\u5165\u6807\u9898\u680f keep-out\uff08\u91cd\u53e0 21.00\u00d79.00\uff09\u2014 \u79fb\u51fa\u56fe\u7b7e\u533a\u6216\u6362\u8fde\u7ebf\u65b9\u5411",
+     "componentType": "part",
+     "bbox": {
+      "minX": 484.5,
+      "minY": 135.5,
+      "maxX": 505.5,
+      "maxY": 144.5
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     },
+     "overlapX": 21,
+     "overlapY": 9
+    },
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "designator": "R33",
+     "primitiveId": "c71c7ae0434edf19",
+     "message": "R33(part) \u4fb5\u5165\u6807\u9898\u680f keep-out\uff08\u91cd\u53e0 21.00\u00d79.00\uff09\u2014 \u79fb\u51fa\u56fe\u7b7e\u533a\u6216\u6362\u8fde\u7ebf\u65b9\u5411",
+     "componentType": "part",
+     "bbox": {
+      "minX": 659.5,
+      "minY": 135.5,
+      "maxX": 680.5,
+      "maxY": 144.5
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     },
+     "overlapX": 21,
+     "overlapY": 9
+    },
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "wirePrimitiveId": "5a175d6a9b52a460",
+     "message": "\u5bfc\u7ebf 5a175d6a9b52a460 \u7a7f\u8fc7\u6807\u9898\u680f keep-out\uff08\u7ebf\u6bb5 (565,140)\u2192(515,140)\uff09\u2014 \u6539\u8d70\u7ebf\u6216\u632a\u5f00\u6240\u8fde\u5668\u4ef6",
+     "at": {
+      "x": 565,
+      "y": 140
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     }
+    },
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "wirePrimitiveId": "96f2020540bf18f9",
+     "message": "\u5bfc\u7ebf 96f2020540bf18f9 \u7a7f\u8fc7\u6807\u9898\u680f keep-out\uff08\u7ebf\u6bb5 (425,140)\u2192(475,140)\uff09\u2014 \u6539\u8d70\u7ebf\u6216\u632a\u5f00\u6240\u8fde\u5668\u4ef6",
+     "at": {
+      "x": 425,
+      "y": 140
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     }
+    },
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "wirePrimitiveId": "bbb58daa77191992",
+     "message": "\u5bfc\u7ebf bbb58daa77191992 \u7a7f\u8fc7\u6807\u9898\u680f keep-out\uff08\u7ebf\u6bb5 (740,140)\u2192(690,140)\uff09\u2014 \u6539\u8d70\u7ebf\u6216\u632a\u5f00\u6240\u8fde\u5668\u4ef6",
+     "at": {
+      "x": 740,
+      "y": 140
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     }
+    },
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "wirePrimitiveId": "bcdc2483dd0dce0f",
+     "message": "\u5bfc\u7ebf bcdc2483dd0dce0f \u7a7f\u8fc7\u6807\u9898\u680f keep-out\uff08\u7ebf\u6bb5 (600,140)\u2192(650,140)\uff09\u2014 \u6539\u8d70\u7ebf\u6216\u632a\u5f00\u6240\u8fde\u5668\u4ef6",
+     "at": {
+      "x": 600,
+      "y": 140
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     }
+    },
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "wirePrimitiveId": "83c99a4193084243",
+     "message": "\u5bfc\u7ebf 83c99a4193084243 \u7a7f\u8fc7\u6807\u9898\u680f keep-out\uff08\u7ebf\u6bb5 (915,140)\u2192(865,140)\uff09\u2014 \u6539\u8d70\u7ebf\u6216\u632a\u5f00\u6240\u8fde\u5668\u4ef6",
+     "at": {
+      "x": 915,
+      "y": 140
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     }
+    },
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "wirePrimitiveId": "7dff6e2c4bec1516",
+     "message": "\u5bfc\u7ebf 7dff6e2c4bec1516 \u7a7f\u8fc7\u6807\u9898\u680f keep-out\uff08\u7ebf\u6bb5 (775,140)\u2192(825,140)\uff09\u2014 \u6539\u8d70\u7ebf\u6216\u632a\u5f00\u6240\u8fde\u5668\u4ef6",
+     "at": {
+      "x": 775,
+      "y": 140
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     }
+    },
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "wirePrimitiveId": "f1b540a118b51b19",
+     "message": "\u5bfc\u7ebf f1b540a118b51b19 \u7a7f\u8fc7\u6807\u9898\u680f keep-out\uff08\u7ebf\u6bb5 (1090,140)\u2192(1040,140)\uff09\u2014 \u6539\u8d70\u7ebf\u6216\u632a\u5f00\u6240\u8fde\u5668\u4ef6",
+     "at": {
+      "x": 1090,
+      "y": 140
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     }
+    },
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "wirePrimitiveId": "c8e1b310513bd021",
+     "message": "\u5bfc\u7ebf c8e1b310513bd021 \u7a7f\u8fc7\u6807\u9898\u680f keep-out\uff08\u7ebf\u6bb5 (950,140)\u2192(1000,140)\uff09\u2014 \u6539\u8d70\u7ebf\u6216\u632a\u5f00\u6240\u8fde\u5668\u4ef6",
+     "at": {
+      "x": 950,
+      "y": 140
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     }
+    }
+   ]
+  },
+  {
+   "sheet": "4",
+   "nativeStrictPassed": true,
+   "bridgePassed": true,
+   "auxiliaryPassed": false,
+   "auxiliaryFindings": [
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "designator": "R42",
+     "primitiveId": "1ae8f459ece8a3ad",
+     "message": "R42(part) \u4fb5\u5165\u6807\u9898\u680f keep-out\uff08\u91cd\u53e0 21.00\u00d78.50\uff09\u2014 \u79fb\u51fa\u56fe\u7b7e\u533a\u6216\u6362\u8fde\u7ebf\u65b9\u5411",
+     "componentType": "part",
+     "bbox": {
+      "minX": 654.5,
+      "minY": 189.5,
+      "maxX": 675.5,
+      "maxY": 200.5
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     },
+     "overlapX": 21,
+     "overlapY": 8.5
+    },
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "wirePrimitiveId": "500065376f687ab6",
+     "message": "\u5bfc\u7ebf 500065376f687ab6 \u7a7f\u8fc7\u6807\u9898\u680f keep-out\uff08\u7ebf\u6bb5 (620,195)\u2192(620,240)\uff09\u2014 \u6539\u8d70\u7ebf\u6216\u632a\u5f00\u6240\u8fde\u5668\u4ef6",
+     "at": {
+      "x": 620,
+      "y": 195
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     }
+    },
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "wirePrimitiveId": "d869aad3ee1e3532",
+     "message": "\u5bfc\u7ebf d869aad3ee1e3532 \u7a7f\u8fc7\u6807\u9898\u680f keep-out\uff08\u7ebf\u6bb5 (730,195)\u2192(685,195)\uff09\u2014 \u6539\u8d70\u7ebf\u6216\u632a\u5f00\u6240\u8fde\u5668\u4ef6",
+     "at": {
+      "x": 730,
+      "y": 195
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     }
+    }
+   ]
+  },
+  {
+   "sheet": "5",
+   "nativeStrictPassed": true,
+   "bridgePassed": true,
+   "auxiliaryPassed": false,
+   "auxiliaryFindings": [
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "designator": "C56",
+     "primitiveId": "83359deb18a2a441",
+     "message": "C56(part) \u4fb5\u5165\u6807\u9898\u680f keep-out\uff08\u91cd\u53e0 21.00\u00d717.00\uff09\u2014 \u79fb\u51fa\u56fe\u7b7e\u533a\u6216\u6362\u8fde\u7ebf\u65b9\u5411",
+     "componentType": "part",
+     "bbox": {
+      "minX": 979.5,
+      "minY": 146.5,
+      "maxX": 1000.5,
+      "maxY": 163.5
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     },
+     "overlapX": 21,
+     "overlapY": 17
+    },
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "designator": "C55",
+     "primitiveId": "b952bb0224231c62",
+     "message": "C55(part) \u4fb5\u5165\u6807\u9898\u680f keep-out\uff08\u91cd\u53e0 21.00\u00d717.00\uff09\u2014 \u79fb\u51fa\u56fe\u7b7e\u533a\u6216\u6362\u8fde\u7ebf\u65b9\u5411",
+     "componentType": "part",
+     "bbox": {
+      "minX": 804.5,
+      "minY": 146.5,
+      "maxX": 825.5,
+      "maxY": 163.5
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     },
+     "overlapX": 21,
+     "overlapY": 17
+    },
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "designator": "U9",
+     "primitiveId": "f4546f7401071922",
+     "message": "U9(part) \u4fb5\u5165\u6807\u9898\u680f keep-out\uff08\u91cd\u53e0 51.00\u00d741.00\uff09\u2014 \u79fb\u51fa\u56fe\u7b7e\u533a\u6216\u6362\u8fde\u7ebf\u65b9\u5411",
+     "componentType": "part",
+     "bbox": {
+      "minX": 564.5,
+      "minY": 134.5,
+      "maxX": 615.5,
+      "maxY": 175.5
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     },
+     "overlapX": 51,
+     "overlapY": 41
+    },
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "wirePrimitiveId": "c3037bed39619df1",
+     "message": "\u5bfc\u7ebf c3037bed39619df1 \u7a7f\u8fc7\u6807\u9898\u680f keep-out\uff08\u7ebf\u6bb5 (490,165)\u2192(555,165)\uff09\u2014 \u6539\u8d70\u7ebf\u6216\u632a\u5f00\u6240\u8fde\u5668\u4ef6",
+     "at": {
+      "x": 490,
+      "y": 165
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     }
+    },
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "wirePrimitiveId": "cd8faedcde717d63",
+     "message": "\u5bfc\u7ebf cd8faedcde717d63 \u7a7f\u8fc7\u6807\u9898\u680f keep-out\uff08\u7ebf\u6bb5 (495,155)\u2192(555,155)\uff09\u2014 \u6539\u8d70\u7ebf\u6216\u632a\u5f00\u6240\u8fde\u5668\u4ef6",
+     "at": {
+      "x": 495,
+      "y": 155
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     }
+    },
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "wirePrimitiveId": "829673af00398121",
+     "message": "\u5bfc\u7ebf 829673af00398121 \u7a7f\u8fc7\u6807\u9898\u680f keep-out\uff08\u7ebf\u6bb5 (495,145)\u2192(555,145)\uff09\u2014 \u6539\u8d70\u7ebf\u6216\u632a\u5f00\u6240\u8fde\u5668\u4ef6",
+     "at": {
+      "x": 495,
+      "y": 145
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     }
+    },
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "wirePrimitiveId": "4473f4a6dd549e4a",
+     "message": "\u5bfc\u7ebf 4473f4a6dd549e4a \u7a7f\u8fc7\u6807\u9898\u680f keep-out\uff08\u7ebf\u6bb5 (685,165)\u2192(625,165)\uff09\u2014 \u6539\u8d70\u7ebf\u6216\u632a\u5f00\u6240\u8fde\u5668\u4ef6",
+     "at": {
+      "x": 685,
+      "y": 165
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     }
+    },
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "wirePrimitiveId": "6896b151130e161c",
+     "message": "\u5bfc\u7ebf 6896b151130e161c \u7a7f\u8fc7\u6807\u9898\u680f keep-out\uff08\u7ebf\u6bb5 (745,155)\u2192(795,155)\uff09\u2014 \u6539\u8d70\u7ebf\u6216\u632a\u5f00\u6240\u8fde\u5668\u4ef6",
+     "at": {
+      "x": 745,
+      "y": 155
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     }
+    },
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "wirePrimitiveId": "6e0f7dce368bde25",
+     "message": "\u5bfc\u7ebf 6e0f7dce368bde25 \u7a7f\u8fc7\u6807\u9898\u680f keep-out\uff08\u7ebf\u6bb5 (885,155)\u2192(835,155)\uff09\u2014 \u6539\u8d70\u7ebf\u6216\u632a\u5f00\u6240\u8fde\u5668\u4ef6",
+     "at": {
+      "x": 885,
+      "y": 155
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     }
+    },
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "wirePrimitiveId": "1e0b61b9859df379",
+     "message": "\u5bfc\u7ebf 1e0b61b9859df379 \u7a7f\u8fc7\u6807\u9898\u680f keep-out\uff08\u7ebf\u6bb5 (1060,155)\u2192(1010,155)\uff09\u2014 \u6539\u8d70\u7ebf\u6216\u632a\u5f00\u6240\u8fde\u5668\u4ef6",
+     "at": {
+      "x": 1060,
+      "y": 155
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     }
+    },
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "wirePrimitiveId": "e5cbd3f253ee940f",
+     "message": "\u5bfc\u7ebf e5cbd3f253ee940f \u7a7f\u8fc7\u6807\u9898\u680f keep-out\uff08\u7ebf\u6bb5 (920,155)\u2192(970,155)\uff09\u2014 \u6539\u8d70\u7ebf\u6216\u632a\u5f00\u6240\u8fde\u5668\u4ef6",
+     "at": {
+      "x": 920,
+      "y": 155
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     }
+    }
+   ]
+  },
+  {
+   "sheet": "6",
+   "nativeStrictPassed": true,
+   "bridgePassed": true,
+   "auxiliaryPassed": false,
+   "auxiliaryFindings": [
+    {
+     "type": "titleblock-overlap",
+     "level": "warn",
+     "wirePrimitiveId": "d7ff17c13e889553",
+     "message": "\u5bfc\u7ebf d7ff17c13e889553 \u7a7f\u8fc7\u6807\u9898\u680f keep-out\uff08\u7ebf\u6bb5 (470,160)\u2192(420,160)\uff09\u2014 \u6539\u8d70\u7ebf\u6216\u632a\u5f00\u6240\u8fde\u5668\u4ef6",
+     "at": {
+      "x": 470,
+      "y": 160
+     },
+     "keepout": {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+     }
+    }
+   ]
+  },
+  {
+   "sheet": "7",
+   "nativeStrictPassed": true,
+   "bridgePassed": true,
+   "auxiliaryPassed": true,
+   "auxiliaryFindings": []
+  }
+ ],
+ "dfm": {
+  "danglingEnds": 0,
+  "acuteAngles": 0,
+  "nonOrthogonal": 0,
+  "trackOverPad": 5,
+  "clearance": 0,
+  "silkscreenFlipped": 27,
+  "overlappingVias": 0,
+  "singleLayerVias": 89,
+  "widthMismatches": 17,
+  "duplicateSegments": 0,
+  "parallelCoupling": 26,
+  "antennaKeepout": 0,
+  "netlessPours": 0,
+  "viaCrossesPlane": 0,
+  "floatingIslands": 1,
+  "powerNotPoured": 3,
+  "netlessViaInPad": 0,
+  "widthUnderSpec": 4,
+  "silkOverPad": 2,
+  "silkOffBoard": 0,
+  "decapTooFar": 13,
+  "viaInPad": 138,
+  "copperNearEdge": 0,
+  "fiducialMissing": 1,
+  "zoneViolation": 0,
+  "internalOnEdge": 0,
+  "connectorPlugClearance": 0,
+  "connectorMatingBlocked": 0,
+  "connectorOpeningInward": 0,
+  "errors": 0,
+  "warnings": 308,
+  "total": 326
+ },
+ "dfmFindings": [
+  {
+   "type": "track-over-pad",
+   "level": "WARN",
+   "net": "FB_RIPPLE",
+   "layer": 1,
+   "designator": "C25",
+   "primitives": [
+    "2c970945e7397808"
+   ],
+   "message": "track passes through same-net pad C25.1 instead of terminating on it [\u89c4\u8303 \u00a71 \u7ebf\u5bbd\u4e0e\u95f4\u8ddd \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 420,
+    "y": 27.4
+   }
+  },
+  {
+   "type": "track-over-pad",
+   "level": "WARN",
+   "net": "VDRV",
+   "layer": 1,
+   "designator": "C30",
+   "primitives": [
+    "dd88adb0f7ed5d92"
+   ],
+   "message": "track passes through same-net pad C30.2 instead of terminating on it [\u89c4\u8303 \u00a71 \u7ebf\u5bbd\u4e0e\u95f4\u8ddd \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 486.2,
+    "y": -60.4
+   }
+  },
+  {
+   "type": "track-over-pad",
+   "level": "WARN",
+   "net": "A485",
+   "layer": 1,
+   "designator": "R62",
+   "primitives": [
+    "ee8fb502bade9138"
+   ],
+   "message": "track passes through same-net pad R62.1 instead of terminating on it [\u89c4\u8303 \u00a71 \u7ebf\u5bbd\u4e0e\u95f4\u8ddd \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 80.2,
+    "y": 406.5
+   }
+  },
+  {
+   "type": "track-over-pad",
+   "level": "WARN",
+   "net": "B485",
+   "layer": 1,
+   "designator": "R62",
+   "primitives": [
+    "6c65a21ca7696c73"
+   ],
+   "message": "track passes through same-net pad R62.2 instead of terminating on it [\u89c4\u8303 \u00a71 \u7ebf\u5bbd\u4e0e\u95f4\u8ddd \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 80.2,
+    "y": 465.8
+   }
+  },
+  {
+   "type": "track-over-pad",
+   "level": "WARN",
+   "net": "B485",
+   "layer": 1,
+   "designator": "D6",
+   "primitives": [
+    "b4c1000a6d088bec"
+   ],
+   "message": "track passes through same-net pad D6.2 instead of terminating on it [\u89c4\u8303 \u00a71 \u7ebf\u5bbd\u4e0e\u95f4\u8ddd \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 226.4,
+    "y": 467
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "VDRV",
+   "primitives": [
+    "8723d1d0be74b7ac"
+   ],
+   "message": "signal via touches tracks on 1 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 619.29,
+    "y": 100
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "VDRV",
+   "primitives": [
+    "f4810d883a23576f"
+   ],
+   "message": "signal via touches tracks on 1 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -361.81,
+    "y": -700.79
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "U",
+   "primitives": [
+    "b9e390a3aab89262"
+   ],
+   "message": "signal via touches tracks on 1 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -605.91,
+    "y": 359.45
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "U",
+   "primitives": [
+    "fc2d90b3bccbbf19"
+   ],
+   "message": "signal via touches tracks on 1 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -574.41,
+    "y": 359.45
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "U",
+   "primitives": [
+    "b39999b63888148b"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -542.91,
+    "y": 359.45
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "U",
+   "primitives": [
+    "549cc07ddebeeffe"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -549.61,
+    "y": 387.4
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "U",
+   "primitives": [
+    "d58f52dd9a9f6557"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -585.04,
+    "y": 387.4
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "V",
+   "primitives": [
+    "1857e0649476011d"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -700.39,
+    "y": -29.92
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "V",
+   "primitives": [
+    "4e19c7a1a55d1bdf"
+   ],
+   "message": "signal via touches tracks on 1 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -700.39,
+    "y": 77.17
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "V",
+   "primitives": [
+    "8e8b4975d1980293"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -700.39,
+    "y": -3.15
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "V",
+   "primitives": [
+    "ec2abb028e5e713a"
+   ],
+   "message": "signal via touches tracks on 1 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -700.39,
+    "y": 23.62
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "V",
+   "primitives": [
+    "22298127cf65dd03"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -700.39,
+    "y": 50.39
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "W",
+   "primitives": [
+    "57af814641a59f44"
+   ],
+   "message": "signal via touches tracks on 1 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -605.91,
+    "y": -143.7
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "W",
+   "primitives": [
+    "91a59422a3deafd5"
+   ],
+   "message": "signal via touches tracks on 1 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -574.41,
+    "y": -143.7
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "W",
+   "primitives": [
+    "559b777aaa39803e"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -542.91,
+    "y": -143.7
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "W",
+   "primitives": [
+    "4c69a62ca074876d"
+   ],
+   "message": "signal via touches tracks on 1 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -549.61,
+    "y": -116.54
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "W",
+   "primitives": [
+    "76cd93db004ea32a"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -585.04,
+    "y": -116.54
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "LOU",
+   "primitives": [
+    "940fedf5124f5410"
+   ],
+   "message": "signal via touches tracks on 1 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -285.43,
+    "y": 232.4
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "VDRV",
+   "primitives": [
+    "7ba8d9a3afb4ad6a"
+   ],
+   "message": "signal via touches tracks on 1 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -160.63,
+    "y": 198.82
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "VDRV",
+   "primitives": [
+    "af83b183227b30e9"
+   ],
+   "message": "signal via touches tracks on 1 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -101.18,
+    "y": -364.8
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "VDRV",
+   "primitives": [
+    "16d37a836614be1a"
+   ],
+   "message": "signal via touches tracks on 1 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 2.52,
+    "y": 35.79
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "UH",
+   "primitives": [
+    "d717971816542f25"
+   ],
+   "message": "signal via touches tracks on 1 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -39.37,
+    "y": -51.57
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "WL",
+   "primitives": [
+    "54c5daa0ede262a5"
+   ],
+   "message": "signal via touches tracks on 1 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -60.24,
+    "y": -25.79
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "WL",
+   "primitives": [
+    "bc076d2abbb6fc58"
+   ],
+   "message": "signal via touches tracks on 1 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 29.13,
+    "y": -257.09
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "VL",
+   "primitives": [
+    "4f3a214d9eb7a080"
+   ],
+   "message": "signal via touches tracks on 1 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -41.73,
+    "y": 0
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "UH",
+   "primitives": [
+    "d842369e04ba48f8"
+   ],
+   "message": "signal via touches tracks on 1 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -11.02,
+    "y": -160.55
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "SWDIO",
+   "primitives": [
+    "c97d698cc152a2d0"
+   ],
+   "message": "signal via touches tracks on 1 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 24.61,
+    "y": -585.59
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "SWCLK",
+   "primitives": [
+    "a175f064b171d0a1"
+   ],
+   "message": "signal via touches tracks on 1 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -24.61,
+    "y": -585.59
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "LO",
+   "primitives": [
+    "10ee5480e06d63de"
+   ],
+   "message": "signal via touches tracks on 1 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 185.83,
+    "y": -692.6
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "BRK",
+   "primitives": [
+    "12c9fb7a4a4d78c5"
+   ],
+   "message": "signal via touches tracks on 1 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 191.1,
+    "y": -763.11
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "IB",
+   "primitives": [
+    "da1659827fa155ee"
+   ],
+   "message": "signal via touches tracks on 1 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 107.09,
+    "y": -672.44
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "A485",
+   "primitives": [
+    "46a9ebcff360f18e"
+   ],
+   "message": "signal via touches tracks on 1 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 185.43,
+    "y": -19.68
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "B485",
+   "primitives": [
+    "7e0ca04d01448aa3"
+   ],
+   "message": "signal via touches tracks on 1 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 124.41,
+    "y": -18.9
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "VDRV",
+   "primitives": [
+    "5a3994098fec3223"
+   ],
+   "message": "signal via touches tracks on 1 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -94.49,
+    "y": -457.87
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "UL",
+   "primitives": [
+    "36b8ecd18c98d619"
+   ],
+   "message": "signal via touches tracks on 1 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -60.63,
+    "y": 25.39
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "U",
+   "primitives": [
+    "9d40c7e1363126ca"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -647.64,
+    "y": 335.43
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "U",
+   "primitives": [
+    "6d0fe3a44947c7e2"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -677.17,
+    "y": 335.43
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "U",
+   "primitives": [
+    "99067d87b85e2ced"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -647.64,
+    "y": 366.14
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "U",
+   "primitives": [
+    "2c555bc341f2f50e"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -677.17,
+    "y": 366.14
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "V",
+   "primitives": [
+    "6061b174755febe0"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -746.46,
+    "y": 87.8
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "V",
+   "primitives": [
+    "f6d21a0d95b46814"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -778.74,
+    "y": 87.8
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "V",
+   "primitives": [
+    "2181d1506e498264"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -778.74,
+    "y": 56.3
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "V",
+   "primitives": [
+    "a3d3c0665d37691c"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -778.74,
+    "y": 24.8
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "W",
+   "primitives": [
+    "06335dec4bc241c8"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -648.82,
+    "y": -171.65
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "W",
+   "primitives": [
+    "e7857d378c96eeb1"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -677.95,
+    "y": -171.65
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "W",
+   "primitives": [
+    "ce51417734558dc0"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -677.95,
+    "y": -201.57
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "W",
+   "primitives": [
+    "9d4d1862e1ee7c6c"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -681.89,
+    "y": -229.53
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "U",
+   "primitives": [
+    "4633bf268ea189e2"
+   ],
+   "message": "signal via touches tracks on 1 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -576.38,
+    "y": 227.56
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "U",
+   "primitives": [
+    "fc2addbf53c3984d"
+   ],
+   "message": "signal via touches tracks on 1 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -576.38,
+    "y": 260.63
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "U",
+   "primitives": [
+    "9855515d540e1d9f"
+   ],
+   "message": "signal via touches tracks on 1 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -576.38,
+    "y": 293.7
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "U",
+   "primitives": [
+    "edc4f7eb8ac8cd33"
+   ],
+   "message": "signal via touches tracks on 1 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -576.38,
+    "y": 326.77
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "U",
+   "primitives": [
+    "e8d11fb7e2eb253f"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -605.91,
+    "y": 227.56
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "U",
+   "primitives": [
+    "dd09ae0bb243d298"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -605.91,
+    "y": 260.63
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "U",
+   "primitives": [
+    "3628b46bbb7794a3"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -605.91,
+    "y": 293.7
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "U",
+   "primitives": [
+    "fd8e605af7cebd05"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -605.91,
+    "y": 326.77
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "V",
+   "primitives": [
+    "ee08eba1bf0d3c9a"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -638.19,
+    "y": -3.15
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "V",
+   "primitives": [
+    "3481821884c58d43"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -638.19,
+    "y": 23.62
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "V",
+   "primitives": [
+    "2582d03135fee270"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -638.19,
+    "y": 50.39
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "V",
+   "primitives": [
+    "1edc844236ad558d"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -638.19,
+    "y": 77.17
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "V",
+   "primitives": [
+    "87bfd3542593f56c"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -669.29,
+    "y": -29.92
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "V",
+   "primitives": [
+    "b8ff9960fd16d5e6"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -669.29,
+    "y": -3.15
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "V",
+   "primitives": [
+    "16f0dfd061f85922"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -669.29,
+    "y": 23.62
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "V",
+   "primitives": [
+    "362a4f0e1bc0029a"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -669.29,
+    "y": 50.39
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "V",
+   "primitives": [
+    "f30739739104567a"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -669.29,
+    "y": 77.17
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "W",
+   "primitives": [
+    "253159a09ca8a656"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -576.38,
+    "y": -177.17
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "W",
+   "primitives": [
+    "c0ca2e8d726f86c4"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -576.38,
+    "y": -206.69
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "W",
+   "primitives": [
+    "0fac5fa9b87322f6"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -576.38,
+    "y": -235.83
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "W",
+   "primitives": [
+    "0bab04f1bcfd30c9"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -605.91,
+    "y": -177.17
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "W",
+   "primitives": [
+    "9f9f635bd7fb4da7"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -605.91,
+    "y": -210.24
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "W",
+   "primitives": [
+    "8f823f54357c1b47"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -605.91,
+    "y": -243.31
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "W",
+   "primitives": [
+    "0e9b8fbdaa8cb936"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -633.46,
+    "y": -148.82
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "U",
+   "primitives": [
+    "a2f7434037b849a4"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -683.07,
+    "y": 303.94
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "U",
+   "primitives": [
+    "49584a3d2b3429de"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -683.07,
+    "y": 272.44
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "V",
+   "primitives": [
+    "60b9b8d1b478dde8"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -778.74,
+    "y": -6.69
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "W",
+   "primitives": [
+    "922b4381f2e053b5"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -605.91,
+    "y": -276.38
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "W",
+   "primitives": [
+    "3d3fbd3ea6624be8"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -576.38,
+    "y": -276.38
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "W",
+   "primitives": [
+    "828ebb8d4c3db839"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -624.41,
+    "y": -121.26
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "U",
+   "primitives": [
+    "065cdd9e10e3599a"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -683.07,
+    "y": 240.94
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "U",
+   "primitives": [
+    "41ef861b8f44530e"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -683.07,
+    "y": 209.45
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "U",
+   "primitives": [
+    "2b75fed7a779ec3b"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -683.07,
+    "y": 177.95
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "V",
+   "primitives": [
+    "ceb9ea79c016bfb0"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -778.74,
+    "y": -38.19
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "V",
+   "primitives": [
+    "77c0b3a76318b8c3"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -778.74,
+    "y": -69.69
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "V",
+   "primitives": [
+    "fa3b317186bcb374"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -778.74,
+    "y": -101.18
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "W",
+   "primitives": [
+    "3ac5d3caf7cbee88"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -693.7,
+    "y": -259.45
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "W",
+   "primitives": [
+    "4c18fcf1ca0391b2"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -693.7,
+    "y": -290.94
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "W",
+   "primitives": [
+    "08ff5f2da0d70ea0"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -693.7,
+    "y": -322.44
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "W",
+   "primitives": [
+    "2c9b4c22c979d6a1"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -681.1,
+    "y": -351.18
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "W",
+   "primitives": [
+    "e2680d8be07079a3"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -681.1,
+    "y": -381.5
+   }
+  },
+  {
+   "type": "single-layer-via",
+   "level": "WARN",
+   "net": "V",
+   "primitives": [
+    "cb4f8112ad4e5a5a"
+   ],
+   "message": "signal via touches tracks on 0 layer(s) \u2014 no layer transition (pointless or dangling) [\u89c4\u8303 \u00a72 \u8fc7\u5b54\u8bbe\u8ba1 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -762.6,
+    "y": 110.63
+   }
+  },
+  {
+   "type": "width-mismatch",
+   "level": "INFO",
+   "net": "GND",
+   "designator": "C23",
+   "widths": [
+    16,
+    40
+   ],
+   "message": "2-pin part C23: entering track widths differ (16.0 vs 40.0 mil) [\u89c4\u8303 \u00a71.2 \u63a8\u8350\u7ebf\u5bbd \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "width-mismatch",
+   "level": "INFO",
+   "net": "GND",
+   "designator": "C26",
+   "widths": [
+    22,
+    35
+   ],
+   "message": "2-pin part C26: entering track widths differ (22.0 vs 35.0 mil) [\u89c4\u8303 \u00a71.2 \u63a8\u8350\u7ebf\u5bbd \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "width-mismatch",
+   "level": "INFO",
+   "net": "GND",
+   "designator": "C31",
+   "widths": [
+    10,
+    16
+   ],
+   "message": "2-pin part C31: entering track widths differ (10.0 vs 16.0 mil) [\u89c4\u8303 \u00a71.2 \u63a8\u8350\u7ebf\u5bbd \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "width-mismatch",
+   "level": "INFO",
+   "net": "SW",
+   "designator": "C32",
+   "widths": [
+    28,
+    15
+   ],
+   "message": "2-pin part C32: entering track widths differ (28.0 vs 15.0 mil) [\u89c4\u8303 \u00a71.2 \u63a8\u8350\u7ebf\u5bbd \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "width-mismatch",
+   "level": "INFO",
+   "net": "GND",
+   "designator": "C33",
+   "widths": [
+    18,
+    48
+   ],
+   "message": "2-pin part C33: entering track widths differ (18.0 vs 48.0 mil) [\u89c4\u8303 \u00a71.2 \u63a8\u8350\u7ebf\u5bbd \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "width-mismatch",
+   "level": "INFO",
+   "net": "GND",
+   "designator": "C34",
+   "widths": [
+    18,
+    48
+   ],
+   "message": "2-pin part C34: entering track widths differ (18.0 vs 48.0 mil) [\u89c4\u8303 \u00a71.2 \u63a8\u8350\u7ebf\u5bbd \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "width-mismatch",
+   "level": "INFO",
+   "net": "GND",
+   "designator": "C35",
+   "widths": [
+    12,
+    27
+   ],
+   "message": "2-pin part C35: entering track widths differ (12.0 vs 27.0 mil) [\u89c4\u8303 \u00a71.2 \u63a8\u8350\u7ebf\u5bbd \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "width-mismatch",
+   "level": "INFO",
+   "net": "GND",
+   "designator": "C36",
+   "widths": [
+    12,
+    30
+   ],
+   "message": "2-pin part C36: entering track widths differ (12.0 vs 30.0 mil) [\u89c4\u8303 \u00a71.2 \u63a8\u8350\u7ebf\u5bbd \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "width-mismatch",
+   "level": "INFO",
+   "net": "IA",
+   "designator": "C53",
+   "widths": [
+    7,
+    10
+   ],
+   "message": "2-pin part C53: entering track widths differ (7.0 vs 10.0 mil) [\u89c4\u8303 \u00a71.2 \u63a8\u8350\u7ebf\u5bbd \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "width-mismatch",
+   "level": "INFO",
+   "net": "IB",
+   "designator": "C54",
+   "widths": [
+    7,
+    10
+   ],
+   "message": "2-pin part C54: entering track widths differ (7.0 vs 10.0 mil) [\u89c4\u8303 \u00a71.2 \u63a8\u8350\u7ebf\u5bbd \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "width-mismatch",
+   "level": "INFO",
+   "net": "VDRV",
+   "designator": "D3",
+   "widths": [
+    16,
+    8
+   ],
+   "message": "2-pin part D3: entering track widths differ (16.0 vs 8.0 mil) [\u89c4\u8303 \u00a71.2 \u63a8\u8350\u7ebf\u5bbd \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "width-mismatch",
+   "level": "INFO",
+   "net": "VDRV",
+   "designator": "D5",
+   "widths": [
+    20,
+    12
+   ],
+   "message": "2-pin part D5: entering track widths differ (20.0 vs 12.0 mil) [\u89c4\u8303 \u00a71.2 \u63a8\u8350\u7ebf\u5bbd \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "width-mismatch",
+   "level": "INFO",
+   "net": "UVLO_SENSE",
+   "designator": "R23",
+   "widths": [
+    5,
+    10
+   ],
+   "message": "2-pin part R23: entering track widths differ (5.0 vs 10.0 mil) [\u89c4\u8303 \u00a71.2 \u63a8\u8350\u7ebf\u5bbd \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "width-mismatch",
+   "level": "INFO",
+   "net": "GND",
+   "designator": "R42",
+   "widths": [
+    18,
+    9
+   ],
+   "message": "2-pin part R42: entering track widths differ (18.0 vs 9.0 mil) [\u89c4\u8303 \u00a71.2 \u63a8\u8350\u7ebf\u5bbd \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "width-mismatch",
+   "level": "INFO",
+   "net": "SU",
+   "designator": "R50",
+   "widths": [
+    8,
+    12
+   ],
+   "message": "2-pin part R50: entering track widths differ (8.0 vs 12.0 mil) [\u89c4\u8303 \u00a71.2 \u63a8\u8350\u7ebf\u5bbd \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "width-mismatch",
+   "level": "INFO",
+   "net": "GND",
+   "designator": "R54",
+   "widths": [
+    15,
+    10
+   ],
+   "message": "2-pin part R54: entering track widths differ (15.0 vs 10.0 mil) [\u89c4\u8303 \u00a71.2 \u63a8\u8350\u7ebf\u5bbd \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "width-mismatch",
+   "level": "INFO",
+   "net": "CS",
+   "designator": "R63",
+   "widths": [
+    6,
+    9
+   ],
+   "message": "2-pin part R63: entering track widths differ (6.0 vs 9.0 mil) [\u89c4\u8303 \u00a71.2 \u63a8\u8350\u7ebf\u5bbd \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "parallel-coupling",
+   "level": "WARN",
+   "nets": [
+    "BST_CAP",
+    "SW"
+   ],
+   "layer": 1,
+   "primitives": [
+    "4a4251b525c717f2",
+    "41303757146fefe1"
+   ],
+   "message": "parallel traces 50.0 mil apart over 51 mil (< 69.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "parallel-coupling",
+   "level": "WARN",
+   "nets": [
+    "GWL",
+    "LOW"
+   ],
+   "layer": 2,
+   "primitives": [
+    "f806b6915df41276",
+    "353f3b4eba849c60"
+   ],
+   "message": "parallel traces 29.1 mil apart over 21 mil (< 36.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "parallel-coupling",
+   "level": "WARN",
+   "nets": [
+    "BSU",
+    "V"
+   ],
+   "layer": 1,
+   "primitives": [
+    "d6f9a431f4ac7f55",
+    "e9717d6e2afc5ef8"
+   ],
+   "message": "parallel traces 25.6 mil apart over 51 mil (< 36.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "parallel-coupling",
+   "level": "WARN",
+   "nets": [
+    "BSU",
+    "HOU"
+   ],
+   "layer": 1,
+   "primitives": [
+    "487361f9f4867050",
+    "6ccf772453948b35"
+   ],
+   "message": "parallel traces 25.6 mil apart over 23 mil (< 36.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "parallel-coupling",
+   "level": "WARN",
+   "nets": [
+    "BSU",
+    "VDRV"
+   ],
+   "layer": 1,
+   "primitives": [
+    "35c7db85aa91fd2f",
+    "9266590349c3fc23"
+   ],
+   "message": "parallel traces 44.1 mil apart over 24 mil (< 48.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "parallel-coupling",
+   "level": "WARN",
+   "nets": [
+    "BSV",
+    "W"
+   ],
+   "layer": 1,
+   "primitives": [
+    "2f45a4f20e20d3a8",
+    "84d56a26c85153a2"
+   ],
+   "message": "parallel traces 26.2 mil apart over 35 mil (< 36.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "parallel-coupling",
+   "level": "WARN",
+   "nets": [
+    "BSV",
+    "W"
+   ],
+   "layer": 1,
+   "primitives": [
+    "bb6d9c3d92a61824",
+    "651d445d40164286"
+   ],
+   "message": "parallel traces 23.2 mil apart over 45 mil (< 36.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "parallel-coupling",
+   "level": "WARN",
+   "nets": [
+    "BSV",
+    "W"
+   ],
+   "layer": 1,
+   "primitives": [
+    "c069340b74152d19",
+    "4949820ab4b9ac7f"
+   ],
+   "message": "parallel traces 13.7 mil apart over 43 mil (< 36.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "parallel-coupling",
+   "level": "WARN",
+   "nets": [
+    "HOW",
+    "W"
+   ],
+   "layer": 1,
+   "primitives": [
+    "95f2762191523127",
+    "2522bc010ec8fd24"
+   ],
+   "message": "parallel traces 25.2 mil apart over 34 mil (< 36.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "parallel-coupling",
+   "level": "WARN",
+   "nets": [
+    "HOW",
+    "W"
+   ],
+   "layer": 1,
+   "primitives": [
+    "c21e14b1ebd2f7b4",
+    "08f09487e829ce99"
+   ],
+   "message": "parallel traces 18.1 mil apart over 30 mil (< 36.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "parallel-coupling",
+   "level": "WARN",
+   "nets": [
+    "HOU",
+    "U"
+   ],
+   "layer": 17,
+   "primitives": [
+    "216ef4f398061118",
+    "29c132e7cddc060f"
+   ],
+   "message": "parallel traces 17.3 mil apart over 145 mil (< 36.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "parallel-coupling",
+   "level": "WARN",
+   "nets": [
+    "HOU",
+    "U"
+   ],
+   "layer": 17,
+   "primitives": [
+    "9f29c7b86589290f",
+    "be0acd50eb66501a"
+   ],
+   "message": "parallel traces 24.8 mil apart over 47 mil (< 36.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "parallel-coupling",
+   "level": "WARN",
+   "nets": [
+    "HOV",
+    "W"
+   ],
+   "layer": 16,
+   "primitives": [
+    "c1a9ccd53381df74",
+    "4cc63e0fadb05774"
+   ],
+   "message": "parallel traces 23.2 mil apart over 187 mil (< 36.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "parallel-coupling",
+   "level": "WARN",
+   "nets": [
+    "HOW",
+    "W"
+   ],
+   "layer": 16,
+   "primitives": [
+    "fa3f7d20ce5f728c",
+    "4cc63e0fadb05774"
+   ],
+   "message": "parallel traces 18.1 mil apart over 165 mil (< 36.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "parallel-coupling",
+   "level": "WARN",
+   "nets": [
+    "LOU",
+    "LOV"
+   ],
+   "layer": 1,
+   "primitives": [
+    "e8c49fbf889641f6",
+    "9c20c0bd3212dd6d"
+   ],
+   "message": "parallel traces 29.2 mil apart over 36 mil (< 36.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "parallel-coupling",
+   "level": "WARN",
+   "nets": [
+    "LOU",
+    "UL"
+   ],
+   "layer": 17,
+   "primitives": [
+    "200d81f2d5c11183",
+    "613ae9aa1efee73b"
+   ],
+   "message": "parallel traces 22.0 mil apart over 110 mil (< 36.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "parallel-coupling",
+   "level": "WARN",
+   "nets": [
+    "LOV",
+    "WL"
+   ],
+   "layer": 16,
+   "primitives": [
+    "2e8e3418638d0703",
+    "6e69989fc22443e0"
+   ],
+   "message": "parallel traces 23.2 mil apart over 49 mil (< 36.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "parallel-coupling",
+   "level": "WARN",
+   "nets": [
+    "LOW",
+    "UL"
+   ],
+   "layer": 17,
+   "primitives": [
+    "1407a38386d89a0f",
+    "613ae9aa1efee73b"
+   ],
+   "message": "parallel traces 19.2 mil apart over 79 mil (< 36.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "parallel-coupling",
+   "level": "WARN",
+   "nets": [
+    "LOW",
+    "UL"
+   ],
+   "layer": 17,
+   "primitives": [
+    "adcac7c000c914c3",
+    "ada7d003fb67dee6"
+   ],
+   "message": "parallel traces 24.8 mil apart over 170 mil (< 36.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "parallel-coupling",
+   "level": "WARN",
+   "nets": [
+    "XI",
+    "XO"
+   ],
+   "layer": 2,
+   "primitives": [
+    "ddc2112da384df5b",
+    "974745044f4798ed"
+   ],
+   "message": "parallel traces 16.7 mil apart over 45 mil (< 18.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "parallel-coupling",
+   "level": "WARN",
+   "nets": [
+    "BRK",
+    "HI"
+   ],
+   "layer": 2,
+   "primitives": [
+    "500d1a79b12971c0",
+    "3873522007be78dd"
+   ],
+   "message": "parallel traces 13.7 mil apart over 49 mil (< 24.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "parallel-coupling",
+   "level": "WARN",
+   "nets": [
+    "BRK",
+    "SCK"
+   ],
+   "layer": 2,
+   "primitives": [
+    "ebd2e998e31e684b",
+    "e6c9d997149a9d23"
+   ],
+   "message": "parallel traces 11.0 mil apart over 55 mil (< 18.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "parallel-coupling",
+   "level": "WARN",
+   "nets": [
+    "BRK",
+    "SCK"
+   ],
+   "layer": 2,
+   "primitives": [
+    "9d271a6fb468837b",
+    "97333eba1c1848db"
+   ],
+   "message": "parallel traces 13.9 mil apart over 22 mil (< 18.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "parallel-coupling",
+   "level": "WARN",
+   "nets": [
+    "A485",
+    "B485"
+   ],
+   "layer": 1,
+   "primitives": [
+    "0376da346e6ddc89",
+    "bf272156db5d7909"
+   ],
+   "message": "parallel traces 14.8 mil apart over 24 mil (< 24.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "parallel-coupling",
+   "level": "WARN",
+   "nets": [
+    "A485",
+    "B485"
+   ],
+   "layer": 16,
+   "primitives": [
+    "9846be342a6de643",
+    "be951ec73026a9e9"
+   ],
+   "message": "parallel traces 13.8 mil apart over 189 mil (< 24.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "parallel-coupling",
+   "level": "WARN",
+   "nets": [
+    "A485",
+    "B485"
+   ],
+   "layer": 16,
+   "primitives": [
+    "136eef8ab3c172c1",
+    "0501fa4474377d0d"
+   ],
+   "message": "parallel traces 22.3 mil apart over 34 mil (< 24.0 mil = 3\u00d7W) \u2014 crosstalk/3W risk [\u89c4\u8303 \u00a74.2 \u51cf\u5c11\u4e32\u6270 \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "silkscreen-flipped",
+   "level": "WARN",
+   "layer": 4,
+   "designator": "U1",
+   "primitives": [
+    "c170c0ce9aecab44e2"
+   ],
+   "message": "designator 'U1' is rotated 90\u00b0 (sideways (\u4fa7\u5411)) \u2014 not upright (\u653e\u53cd/\u671d\u5411\u4e0d\u6b63) [\u89c4\u8303 \u00a711.2 \u4f4d\u53f7\u6e05\u6670\u53ef\u8fa8 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 318.28,
+    "y": -178.57
+   }
+  },
+  {
+   "type": "silkscreen-flipped",
+   "level": "WARN",
+   "layer": 3,
+   "designator": "U9",
+   "primitives": [
+    "4d50d6b28668984ae30"
+   ],
+   "message": "designator 'U9' is rotated 90\u00b0 (sideways (\u4fa7\u5411)) \u2014 not upright (\u653e\u53cd/\u671d\u5411\u4e0d\u6b63) [\u89c4\u8303 \u00a711.2 \u4f4d\u53f7\u6e05\u6670\u53ef\u8fa8 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 243.8,
+    "y": -425.67
+   }
+  },
+  {
+   "type": "silkscreen-flipped",
+   "level": "WARN",
+   "layer": 3,
+   "designator": "C31",
+   "primitives": [
+    "e5ccfcb08e3d4976e18"
+   ],
+   "message": "designator 'C31' is rotated 90\u00b0 (sideways (\u4fa7\u5411)) \u2014 not upright (\u653e\u53cd/\u671d\u5411\u4e0d\u6b63) [\u89c4\u8303 \u00a711.2 \u4f4d\u53f7\u6e05\u6670\u53ef\u8fa8 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 571.36,
+    "y": 156.32
+   }
+  },
+  {
+   "type": "silkscreen-flipped",
+   "level": "WARN",
+   "layer": 4,
+   "designator": "C35",
+   "primitives": [
+    "5681e53d8eaccf67e20"
+   ],
+   "message": "designator 'C35' is rotated 90\u00b0 (sideways (\u4fa7\u5411)) \u2014 not upright (\u653e\u53cd/\u671d\u5411\u4e0d\u6b63) [\u89c4\u8303 \u00a711.2 \u4f4d\u53f7\u6e05\u6670\u53ef\u8fa8 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -109.94,
+    "y": -396.63
+   }
+  },
+  {
+   "type": "silkscreen-flipped",
+   "level": "WARN",
+   "layer": 4,
+   "designator": "C36",
+   "primitives": [
+    "6abe15ccdfdb021ee20"
+   ],
+   "message": "designator 'C36' is rotated 90\u00b0 (sideways (\u4fa7\u5411)) \u2014 not upright (\u653e\u53cd/\u671d\u5411\u4e0d\u6b63) [\u89c4\u8303 \u00a711.2 \u4f4d\u53f7\u6e05\u6670\u53ef\u8fa8 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 289.97,
+    "y": 211.2
+   }
+  },
+  {
+   "type": "silkscreen-flipped",
+   "level": "WARN",
+   "layer": 3,
+   "designator": "R25",
+   "primitives": [
+    "3116dbaea665c473e16"
+   ],
+   "message": "designator 'R25' is rotated 90\u00b0 (sideways (\u4fa7\u5411)) \u2014 not upright (\u653e\u53cd/\u671d\u5411\u4e0d\u6b63) [\u89c4\u8303 \u00a711.2 \u4f4d\u53f7\u6e05\u6670\u53ef\u8fa8 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 268.76,
+    "y": -30.66
+   }
+  },
+  {
+   "type": "silkscreen-flipped",
+   "level": "WARN",
+   "layer": 3,
+   "designator": "R26",
+   "primitives": [
+    "994a562d921c809ee16"
+   ],
+   "message": "designator 'R26' is rotated 90\u00b0 (sideways (\u4fa7\u5411)) \u2014 not upright (\u653e\u53cd/\u671d\u5411\u4e0d\u6b63) [\u89c4\u8303 \u00a711.2 \u4f4d\u53f7\u6e05\u6670\u53ef\u8fa8 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 536.79,
+    "y": 7.83
+   }
+  },
+  {
+   "type": "silkscreen-flipped",
+   "level": "WARN",
+   "layer": 4,
+   "designator": "C3",
+   "primitives": [
+    "f33e4da69d47b0aee18"
+   ],
+   "message": "designator 'C3' is rotated 90\u00b0 (sideways (\u4fa7\u5411)) \u2014 not upright (\u653e\u53cd/\u671d\u5411\u4e0d\u6b63) [\u89c4\u8303 \u00a711.2 \u4f4d\u53f7\u6e05\u6670\u53ef\u8fa8 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 211.71,
+    "y": -400.8
+   }
+  },
+  {
+   "type": "silkscreen-flipped",
+   "level": "WARN",
+   "layer": 3,
+   "designator": "C26",
+   "primitives": [
+    "11e2135b1177554ee20"
+   ],
+   "message": "designator 'C26' is rotated 90\u00b0 (sideways (\u4fa7\u5411)) \u2014 not upright (\u653e\u53cd/\u671d\u5411\u4e0d\u6b63) [\u89c4\u8303 \u00a711.2 \u4f4d\u53f7\u6e05\u6670\u53ef\u8fa8 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 742.62,
+    "y": -18.88
+   }
+  },
+  {
+   "type": "silkscreen-flipped",
+   "level": "WARN",
+   "layer": 4,
+   "designator": "C71",
+   "primitives": [
+    "d80246b3667db31ae18"
+   ],
+   "message": "designator 'C71' is rotated 90\u00b0 (sideways (\u4fa7\u5411)) \u2014 not upright (\u653e\u53cd/\u671d\u5411\u4e0d\u6b63) [\u89c4\u8303 \u00a711.2 \u4f4d\u53f7\u6e05\u6670\u53ef\u8fa8 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 101.71,
+    "y": -402.22
+   }
+  },
+  {
+   "type": "silkscreen-flipped",
+   "level": "WARN",
+   "layer": 4,
+   "designator": "C72",
+   "primitives": [
+    "bedc7b74eeb66414e18"
+   ],
+   "message": "designator 'C72' is rotated 90\u00b0 (sideways (\u4fa7\u5411)) \u2014 not upright (\u653e\u53cd/\u671d\u5411\u4e0d\u6b63) [\u89c4\u8303 \u00a711.2 \u4f4d\u53f7\u6e05\u6670\u53ef\u8fa8 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -116.75,
+    "y": -457.85
+   }
+  },
+  {
+   "type": "silkscreen-flipped",
+   "level": "WARN",
+   "layer": 3,
+   "designator": "R23",
+   "primitives": [
+    "8d0f6067ca873c01e16"
+   ],
+   "message": "designator 'R23' is rotated 90\u00b0 (sideways (\u4fa7\u5411)) \u2014 not upright (\u653e\u53cd/\u671d\u5411\u4e0d\u6b63) [\u89c4\u8303 \u00a711.2 \u4f4d\u53f7\u6e05\u6670\u53ef\u8fa8 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 73.52,
+    "y": 52.02
+   }
+  },
+  {
+   "type": "silkscreen-flipped",
+   "level": "WARN",
+   "layer": 3,
+   "designator": "R30",
+   "primitives": [
+    "a3e446cacbc8bc35e16"
+   ],
+   "message": "designator 'R30' is rotated 90\u00b0 (sideways (\u4fa7\u5411)) \u2014 not upright (\u653e\u53cd/\u671d\u5411\u4e0d\u6b63) [\u89c4\u8303 \u00a711.2 \u4f4d\u53f7\u6e05\u6670\u53ef\u8fa8 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -33.96,
+    "y": -208.73
+   }
+  },
+  {
+   "type": "silkscreen-flipped",
+   "level": "WARN",
+   "layer": 3,
+   "designator": "R31",
+   "primitives": [
+    "8e12b34cc751a5fee16"
+   ],
+   "message": "designator 'R31' is rotated 90\u00b0 (sideways (\u4fa7\u5411)) \u2014 not upright (\u653e\u53cd/\u671d\u5411\u4e0d\u6b63) [\u89c4\u8303 \u00a711.2 \u4f4d\u53f7\u6e05\u6670\u53ef\u8fa8 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -33.96,
+    "y": -327.04
+   }
+  },
+  {
+   "type": "silkscreen-flipped",
+   "level": "WARN",
+   "layer": 4,
+   "designator": "R35",
+   "primitives": [
+    "b8a0e548af016b0ee16"
+   ],
+   "message": "designator 'R35' is rotated 90\u00b0 (sideways (\u4fa7\u5411)) \u2014 not upright (\u653e\u53cd/\u671d\u5411\u4e0d\u6b63) [\u89c4\u8303 \u00a711.2 \u4f4d\u53f7\u6e05\u6670\u53ef\u8fa8 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 10.37,
+    "y": -326.56
+   }
+  },
+  {
+   "type": "silkscreen-flipped",
+   "level": "WARN",
+   "layer": 4,
+   "designator": "R44",
+   "primitives": [
+    "0b461ca9a24d5d97e16"
+   ],
+   "message": "designator 'R44' is rotated 90\u00b0 (sideways (\u4fa7\u5411)) \u2014 not upright (\u653e\u53cd/\u671d\u5411\u4e0d\u6b63) [\u89c4\u8303 \u00a711.2 \u4f4d\u53f7\u6e05\u6670\u53ef\u8fa8 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -299.11,
+    "y": 263.8
+   }
+  },
+  {
+   "type": "silkscreen-flipped",
+   "level": "WARN",
+   "layer": 4,
+   "designator": "R46",
+   "primitives": [
+    "595ddbcccc9fbb39e16"
+   ],
+   "message": "designator 'R46' is rotated 270\u00b0 (sideways (\u4fa7\u5411)) \u2014 not upright (\u653e\u53cd/\u671d\u5411\u4e0d\u6b63) [\u89c4\u8303 \u00a711.2 \u4f4d\u53f7\u6e05\u6670\u53ef\u8fa8 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -388.77,
+    "y": -158.18
+   }
+  },
+  {
+   "type": "silkscreen-flipped",
+   "level": "WARN",
+   "layer": 4,
+   "designator": "R48",
+   "primitives": [
+    "d64ca7c32533c3e9e16"
+   ],
+   "message": "designator 'R48' is rotated 90\u00b0 (sideways (\u4fa7\u5411)) \u2014 not upright (\u653e\u53cd/\u671d\u5411\u4e0d\u6b63) [\u89c4\u8303 \u00a711.2 \u4f4d\u53f7\u6e05\u6670\u53ef\u8fa8 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -246.56,
+    "y": -371.08
+   }
+  },
+  {
+   "type": "silkscreen-flipped",
+   "level": "WARN",
+   "layer": 4,
+   "designator": "R49",
+   "primitives": [
+    "7f4392b5fe4671d0e16"
+   ],
+   "message": "designator 'R49' is rotated 90\u00b0 (sideways (\u4fa7\u5411)) \u2014 not upright (\u653e\u53cd/\u671d\u5411\u4e0d\u6b63) [\u89c4\u8303 \u00a711.2 \u4f4d\u53f7\u6e05\u6670\u53ef\u8fa8 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -701.08,
+    "y": 280.4
+   }
+  },
+  {
+   "type": "silkscreen-flipped",
+   "level": "WARN",
+   "layer": 4,
+   "designator": "R50",
+   "primitives": [
+    "a136ec6dad646fd2e16"
+   ],
+   "message": "designator 'R50' is rotated 90\u00b0 (sideways (\u4fa7\u5411)) \u2014 not upright (\u653e\u53cd/\u671d\u5411\u4e0d\u6b63) [\u89c4\u8303 \u00a711.2 \u4f4d\u53f7\u6e05\u6670\u53ef\u8fa8 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -270.18,
+    "y": 35.03
+   }
+  },
+  {
+   "type": "silkscreen-flipped",
+   "level": "WARN",
+   "layer": 4,
+   "designator": "R51",
+   "primitives": [
+    "7259eafa28ae7381e16"
+   ],
+   "message": "designator 'R51' is rotated 90\u00b0 (sideways (\u4fa7\u5411)) \u2014 not upright (\u653e\u53cd/\u671d\u5411\u4e0d\u6b63) [\u89c4\u8303 \u00a711.2 \u4f4d\u53f7\u6e05\u6670\u53ef\u8fa8 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -798.72,
+    "y": 38.12
+   }
+  },
+  {
+   "type": "silkscreen-flipped",
+   "level": "WARN",
+   "layer": 4,
+   "designator": "R52",
+   "primitives": [
+    "8e7ad9b3351bab46e16"
+   ],
+   "message": "designator 'R52' is rotated 90\u00b0 (sideways (\u4fa7\u5411)) \u2014 not upright (\u653e\u53cd/\u671d\u5411\u4e0d\u6b63) [\u89c4\u8303 \u00a711.2 \u4f4d\u53f7\u6e05\u6670\u53ef\u8fa8 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -373.48,
+    "y": -35.78
+   }
+  },
+  {
+   "type": "silkscreen-flipped",
+   "level": "WARN",
+   "layer": 4,
+   "designator": "R53",
+   "primitives": [
+    "bd1d3baf28b25cf7e16"
+   ],
+   "message": "designator 'R53' is rotated 90\u00b0 (sideways (\u4fa7\u5411)) \u2014 not upright (\u653e\u53cd/\u671d\u5411\u4e0d\u6b63) [\u89c4\u8303 \u00a711.2 \u4f4d\u53f7\u6e05\u6670\u53ef\u8fa8 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -701.08,
+    "y": -217.19
+   }
+  },
+  {
+   "type": "silkscreen-flipped",
+   "level": "WARN",
+   "layer": 4,
+   "designator": "R54",
+   "primitives": [
+    "5e8c93db4906ce3be16"
+   ],
+   "message": "designator 'R54' is rotated 90\u00b0 (sideways (\u4fa7\u5411)) \u2014 not upright (\u653e\u53cd/\u671d\u5411\u4e0d\u6b63) [\u89c4\u8303 \u00a711.2 \u4f4d\u53f7\u6e05\u6670\u53ef\u8fa8 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -293.92,
+    "y": -92.94
+   }
+  },
+  {
+   "type": "silkscreen-flipped",
+   "level": "WARN",
+   "layer": 4,
+   "designator": "R63",
+   "primitives": [
+    "4fa8f343f4659053e16"
+   ],
+   "message": "designator 'R63' is rotated 90\u00b0 (sideways (\u4fa7\u5411)) \u2014 not upright (\u653e\u53cd/\u671d\u5411\u4e0d\u6b63) [\u89c4\u8303 \u00a711.2 \u4f4d\u53f7\u6e05\u6670\u53ef\u8fa8 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 225.49,
+    "y": 310.67
+   }
+  },
+  {
+   "type": "silkscreen-flipped",
+   "level": "WARN",
+   "layer": 4,
+   "designator": "R64",
+   "primitives": [
+    "4bb48c40167d2f63e16"
+   ],
+   "message": "designator 'R64' is rotated 180\u00b0 (upside-down (\u4e0a\u4e0b\u98a0\u5012)) \u2014 not upright (\u653e\u53cd/\u671d\u5411\u4e0d\u6b63) [\u89c4\u8303 \u00a711.2 \u4f4d\u53f7\u6e05\u6670\u53ef\u8fa8 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 56.07,
+    "y": -272.3
+   }
+  },
+  {
+   "type": "silkscreen-flipped",
+   "level": "WARN",
+   "layer": 4,
+   "designator": "Y1",
+   "primitives": [
+    "bf5f64045be4e7f7e23"
+   ],
+   "message": "designator 'Y1' is rotated 90\u00b0 (sideways (\u4fa7\u5411)) \u2014 not upright (\u653e\u53cd/\u671d\u5411\u4e0d\u6b63) [\u89c4\u8303 \u00a711.2 \u4f4d\u53f7\u6e05\u6670\u53ef\u8fa8 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 513.88,
+    "y": -46.98
+   }
+  },
+  {
+   "type": "silk-over-pad",
+   "level": "WARN",
+   "layer": 3,
+   "designator": "D5",
+   "primitives": [
+    "8e12b34cc751a5fee16"
+   ],
+   "message": "silk text Designator \"R31\" overlaps pad D5.2 \u2014 fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [\u89c4\u8303 \u00a711.2 \u4e1d\u5370\u4e0d\u538b\u710a\u76d8 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -101.2,
+    "y": -364.8
+   }
+  },
+  {
+   "type": "silk-over-pad",
+   "level": "WARN",
+   "layer": 4,
+   "designator": "R42",
+   "primitives": [
+    "5e8c93db4906ce3be16"
+   ],
+   "message": "silk text Designator \"R54\" overlaps pad R42.1 \u2014 fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [\u89c4\u8303 \u00a711.2 \u4e1d\u5370\u4e0d\u538b\u710a\u76d8 \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -195.1,
+    "y": -120.7
+   }
+  },
+  {
+   "type": "decap-too-far",
+   "level": "WARN",
+   "net": "VBUS",
+   "designator": "C21",
+   "message": "decoupling cap C21 sits 104mil (2.6mm) from the nearest VBUS pin U2.2 \u2014 a decap must hug its IC (\u2264100mil / 2.54mm) [\u89c4\u8303 \u00a73.1 \u53bb\u8026\u7535\u5bb9\u7d27\u8d34IC \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 26.8,
+    "y": 210.6
+   }
+  },
+  {
+   "type": "decap-too-far",
+   "level": "WARN",
+   "net": "VBUS",
+   "designator": "C22",
+   "message": "decoupling cap C22 sits 357mil (9.1mm) from the nearest VBUS pin U2.2 \u2014 a decap must hug its IC (\u2264100mil / 2.54mm) [\u89c4\u8303 \u00a73.1 \u53bb\u8026\u7535\u5bb9\u7d27\u8d34IC \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -201.5,
+    "y": 424
+   }
+  },
+  {
+   "type": "decap-too-far",
+   "level": "WARN",
+   "net": "VBUS",
+   "designator": "C23",
+   "message": "decoupling cap C23 sits 199mil (5.1mm) from the nearest VBUS pin U2.2 \u2014 a decap must hug its IC (\u2264100mil / 2.54mm) [\u89c4\u8303 \u00a73.1 \u53bb\u8026\u7535\u5bb9\u7d27\u8d34IC \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 9.6,
+    "y": 430.7
+   }
+  },
+  {
+   "type": "decap-too-far",
+   "level": "WARN",
+   "net": "VBUS",
+   "designator": "C24",
+   "message": "decoupling cap C24 sits 719mil (18.3mm) from the nearest VBUS pin U2.2 \u2014 a decap must hug its IC (\u2264100mil / 2.54mm) [\u89c4\u8303 \u00a73.1 \u53bb\u8026\u7535\u5bb9\u7d27\u8d34IC \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -18.6,
+    "y": -443.7
+   }
+  },
+  {
+   "type": "decap-too-far",
+   "level": "WARN",
+   "net": "3V3",
+   "designator": "C28",
+   "message": "decoupling cap C28 sits 116mil (2.9mm) from the nearest 3V3 pin U3.6 \u2014 a decap must hug its IC (\u2264100mil / 2.54mm) [\u89c4\u8303 \u00a73.1 \u53bb\u8026\u7535\u5bb9\u7d27\u8d34IC \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -225,
+    "y": -472.4
+   }
+  },
+  {
+   "type": "decap-too-far",
+   "level": "WARN",
+   "net": "3V3",
+   "designator": "C29",
+   "message": "decoupling cap C29 sits 160mil (4.1mm) from the nearest 3V3 pin U3.6 \u2014 a decap must hug its IC (\u2264100mil / 2.54mm) [\u89c4\u8303 \u00a73.1 \u53bb\u8026\u7535\u5bb9\u7d27\u8d34IC \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -152.4,
+    "y": -496.1
+   }
+  },
+  {
+   "type": "decap-too-far",
+   "level": "WARN",
+   "net": "VBUS",
+   "designator": "C33",
+   "message": "decoupling cap C33 sits 844mil (21.5mm) from the nearest VBUS pin U2.2 \u2014 a decap must hug its IC (\u2264100mil / 2.54mm) [\u89c4\u8303 \u00a73.1 \u53bb\u8026\u7535\u5bb9\u7d27\u8d34IC \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -312.7,
+    "y": -465
+   }
+  },
+  {
+   "type": "decap-too-far",
+   "level": "WARN",
+   "net": "VBUS",
+   "designator": "C34",
+   "message": "decoupling cap C34 sits 926mil (23.5mm) from the nearest VBUS pin U2.2 \u2014 a decap must hug its IC (\u2264100mil / 2.54mm) [\u89c4\u8303 \u00a73.1 \u53bb\u8026\u7535\u5bb9\u7d27\u8d34IC \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -312.7,
+    "y": -558.7
+   }
+  },
+  {
+   "type": "decap-too-far",
+   "level": "WARN",
+   "net": "VBUS",
+   "designator": "C35",
+   "message": "decoupling cap C35 sits 652mil (16.6mm) from the nearest VBUS pin U2.2 \u2014 a decap must hug its IC (\u2264100mil / 2.54mm) [\u89c4\u8303 \u00a73.1 \u53bb\u8026\u7535\u5bb9\u7d27\u8d34IC \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -33.8,
+    "y": -372.4
+   }
+  },
+  {
+   "type": "decap-too-far",
+   "level": "WARN",
+   "net": "VBUS",
+   "designator": "C36",
+   "message": "decoupling cap C36 sits 204mil (5.2mm) from the nearest VBUS pin U2.2 \u2014 a decap must hug its IC (\u2264100mil / 2.54mm) [\u89c4\u8303 \u00a73.1 \u53bb\u8026\u7535\u5bb9\u7d27\u8d34IC \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 315.7,
+    "y": 304.2
+   }
+  },
+  {
+   "type": "decap-too-far",
+   "level": "WARN",
+   "net": "3V3",
+   "designator": "C5",
+   "message": "decoupling cap C5 sits 140mil (3.6mm) from the nearest 3V3 pin U1.1 \u2014 a decap must hug its IC (\u2264100mil / 2.54mm) [\u89c4\u8303 \u00a73.1 \u53bb\u8026\u7535\u5bb9\u7d27\u8d34IC \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 574.8,
+    "y": 58.9
+   }
+  },
+  {
+   "type": "decap-too-far",
+   "level": "WARN",
+   "net": "3V3",
+   "designator": "C56",
+   "message": "decoupling cap C56 sits 107mil (2.7mm) from the nearest 3V3 pin U9.5 \u2014 a decap must hug its IC (\u2264100mil / 2.54mm) [\u89c4\u8303 \u00a73.1 \u53bb\u8026\u7535\u5bb9\u7d27\u8d34IC \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 97.4,
+    "y": -515
+   }
+  },
+  {
+   "type": "decap-too-far",
+   "level": "WARN",
+   "net": "3V3",
+   "designator": "C6",
+   "message": "decoupling cap C6 sits 236mil (6.0mm) from the nearest 3V3 pin U1.1 \u2014 a decap must hug its IC (\u2264100mil / 2.54mm) [\u89c4\u8303 \u00a73.1 \u53bb\u8026\u7535\u5bb9\u7d27\u8d34IC \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 716.5,
+    "y": 31.5
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "U",
+   "designator": "TP1",
+   "primitives": [
+    "b9e390a3aab89262"
+   ],
+   "message": "via sits ON pad TP1.1 (net U) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -605.91,
+    "y": 359.45
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "V",
+   "designator": "TP2",
+   "primitives": [
+    "1857e0649476011d"
+   ],
+   "message": "via sits ON pad TP2.1 (net V) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -700.39,
+    "y": -29.92
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "V",
+   "designator": "TP2",
+   "primitives": [
+    "4e19c7a1a55d1bdf"
+   ],
+   "message": "via sits ON pad TP2.1 (net V) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -700.39,
+    "y": 77.17
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "V",
+   "designator": "TP2",
+   "primitives": [
+    "8e8b4975d1980293"
+   ],
+   "message": "via sits ON pad TP2.1 (net V) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -700.39,
+    "y": -3.15
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "V",
+   "designator": "TP2",
+   "primitives": [
+    "ec2abb028e5e713a"
+   ],
+   "message": "via sits ON pad TP2.1 (net V) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -700.39,
+    "y": 23.62
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "V",
+   "designator": "TP2",
+   "primitives": [
+    "22298127cf65dd03"
+   ],
+   "message": "via sits ON pad TP2.1 (net V) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -700.39,
+    "y": 50.39
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "SU",
+   "designator": "R41",
+   "primitives": [
+    "774be4a8a58baaef"
+   ],
+   "message": "via sits ON pad R41.1 (net SU) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -189.37,
+    "y": 249.21
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "HOU",
+   "designator": "U4",
+   "primitives": [
+    "2301ee766ee95443"
+   ],
+   "message": "via sits ON pad U4.13 (net HOU) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -270.47,
+    "y": 76.61
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "HOV",
+   "designator": "U4",
+   "primitives": [
+    "4759020ee19c611e"
+   ],
+   "message": "via sits ON pad U4.16 (net HOV) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -268.5,
+    "y": -1.97
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "V",
+   "designator": "U4",
+   "primitives": [
+    "4c9e689929cb6cb4"
+   ],
+   "message": "via sits ON pad U4.15 (net V) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -275.59,
+    "y": 24.41
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "LOU",
+   "designator": "R44",
+   "primitives": [
+    "940fedf5124f5410"
+   ],
+   "message": "via sits ON pad R44.1 (net LOU) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -285.43,
+    "y": 232.4
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "VDRV",
+   "designator": "C11",
+   "primitives": [
+    "7ba8d9a3afb4ad6a"
+   ],
+   "message": "via sits ON pad C11.1 (net VDRV) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -160.63,
+    "y": 198.82
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "VDRV",
+   "designator": "D5",
+   "primitives": [
+    "af83b183227b30e9"
+   ],
+   "message": "via sits ON pad D5.2 (net VDRV) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -101.18,
+    "y": -364.8
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "VDRV",
+   "designator": "C10",
+   "primitives": [
+    "16d37a836614be1a"
+   ],
+   "message": "via sits ON pad C10.2 (net VDRV) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 2.52,
+    "y": 35.79
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "GND",
+   "designator": "C11",
+   "primitives": [
+    "b9c7121c0179ed0f"
+   ],
+   "message": "via sits ON pad C11.2 (net GND) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -86.61,
+    "y": 198.82
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "GND",
+   "designator": "Y1",
+   "primitives": [
+    "51d9eb67a0633340"
+   ],
+   "message": "via sits ON pad Y1.4 (net GND) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 575.6,
+    "y": -102.4
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "GND",
+   "designator": "Y1",
+   "primitives": [
+    "3411c81522fd4967"
+   ],
+   "message": "via sits ON pad Y1.2 (net GND) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 644.5,
+    "y": -189.1
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "GND",
+   "designator": "C7",
+   "primitives": [
+    "635297c8eabe3909"
+   ],
+   "message": "via sits ON pad C7.1 (net GND) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 722.4,
+    "y": -49.2
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "GND",
+   "designator": "C8",
+   "primitives": [
+    "f16037c819ace804"
+   ],
+   "message": "via sits ON pad C8.2 (net GND) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 722.4,
+    "y": -225.2
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "NRST",
+   "designator": "C9",
+   "primitives": [
+    "1ff262319394412f"
+   ],
+   "message": "via sits ON pad C9.1 (net NRST) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 572.83,
+    "y": -340.55
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "3V3",
+   "designator": "R2",
+   "primitives": [
+    "90cab12d4f3eebb9"
+   ],
+   "message": "via sits ON pad R2.1 (net 3V3) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 690.9,
+    "y": -345.9
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "3V3",
+   "designator": "C3",
+   "primitives": [
+    "b88e0b485c000df2"
+   ],
+   "message": "via sits ON pad C3.1 (net 3V3) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 175,
+    "y": -342.4
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "UH",
+   "designator": "U4",
+   "primitives": [
+    "d717971816542f25"
+   ],
+   "message": "via sits ON pad U4.3 (net UH) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -39.37,
+    "y": -51.57
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "VH",
+   "designator": "R31",
+   "primitives": [
+    "9eadd2ddd0373e33"
+   ],
+   "message": "via sits ON pad R31.1 (net VH) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -1.2,
+    "y": -285.3
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "WH",
+   "designator": "R32",
+   "primitives": [
+    "c8c9a9f6c673e41d"
+   ],
+   "message": "via sits ON pad R32.1 (net WH) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 129.69,
+    "y": -325
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "WL",
+   "designator": "U4",
+   "primitives": [
+    "54c5daa0ede262a5"
+   ],
+   "message": "via sits ON pad U4.4 (net WL) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -60.24,
+    "y": -25.79
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "WL",
+   "designator": "R35",
+   "primitives": [
+    "bc076d2abbb6fc58"
+   ],
+   "message": "via sits ON pad R35.1 (net WL) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 29.13,
+    "y": -257.09
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "VL",
+   "designator": "U4",
+   "primitives": [
+    "4f3a214d9eb7a080"
+   ],
+   "message": "via sits ON pad U4.5 (net VL) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -41.73,
+    "y": 0
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "3V3",
+   "designator": "C6",
+   "primitives": [
+    "8acac43f1df0b4c9"
+   ],
+   "message": "via sits ON pad C6.1 (net 3V3) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 734.25,
+    "y": 49.25
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "UH",
+   "designator": "R30",
+   "primitives": [
+    "d842369e04ba48f8"
+   ],
+   "message": "via sits ON pad R30.1 (net UH) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -11.02,
+    "y": -160.55
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "MISO",
+   "designator": "U8",
+   "primitives": [
+    "a8e83f459a3aa767"
+   ],
+   "message": "via sits ON pad U8.6 (net MISO) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 35.04,
+    "y": -105.91
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "SWDIO",
+   "designator": "J1",
+   "primitives": [
+    "c97d698cc152a2d0"
+   ],
+   "message": "via sits ON pad J1.2 (net SWDIO) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 24.61,
+    "y": -585.59
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "SWCLK",
+   "designator": "J1",
+   "primitives": [
+    "a175f064b171d0a1"
+   ],
+   "message": "via sits ON pad J1.3 (net SWCLK) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -24.61,
+    "y": -585.59
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "3V3",
+   "designator": "J1",
+   "primitives": [
+    "aae866b3640b35e1"
+   ],
+   "message": "via sits ON pad J1.1 (net 3V3) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 73.8,
+    "y": -585.6
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "TX",
+   "designator": "U7",
+   "primitives": [
+    "28016de3eb7fc689"
+   ],
+   "message": "via sits ON pad U7.4 (net TX) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 225.35,
+    "y": -209.45
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "RX",
+   "designator": "U7",
+   "primitives": [
+    "4bb6159b5a848f20"
+   ],
+   "message": "via sits ON pad U7.1 (net RX) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 73.11,
+    "y": -272.2
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "IB",
+   "designator": "R60",
+   "primitives": [
+    "f19b70e2b341ffdb"
+   ],
+   "message": "via sits ON pad R60.1 (net IB) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 520.08,
+    "y": -308.66
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "GND",
+   "designator": "C53",
+   "primitives": [
+    "352ac4816b09d158"
+   ],
+   "message": "via sits ON pad C53.1 (net GND) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 635.8,
+    "y": -226.4
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "GND",
+   "designator": "R56",
+   "primitives": [
+    "c9d55def659a5daf"
+   ],
+   "message": "via sits ON pad R56.2 (net GND) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 411.4,
+    "y": -122.6
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "3V3",
+   "designator": "C2",
+   "primitives": [
+    "4f3e34f3b55ef47b"
+   ],
+   "message": "via sits ON pad C2.1 (net 3V3) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 583.15,
+    "y": -263.78
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "3V3",
+   "designator": "U5",
+   "primitives": [
+    "ac75d00137372d34"
+   ],
+   "message": "via sits ON pad U5.6 (net 3V3) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -94.09,
+    "y": 377.17
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "VDRV",
+   "designator": "C71",
+   "primitives": [
+    "5cfa294946f328f7"
+   ],
+   "message": "via sits ON pad C71.1 (net VDRV) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 55.91,
+    "y": -397.64
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "3V3",
+   "designator": "R71",
+   "primitives": [
+    "7a8f34f45e395bb6"
+   ],
+   "message": "via sits ON pad R71.1 (net 3V3) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 9.4,
+    "y": -763.1
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "IB",
+   "designator": "U10",
+   "primitives": [
+    "1b760aec5ec28438"
+   ],
+   "message": "via sits ON pad U10.8 (net IB) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 271.65,
+    "y": -654.33
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "LO",
+   "designator": "U10",
+   "primitives": [
+    "10ee5480e06d63de"
+   ],
+   "message": "via sits ON pad U10.10 (net LO) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 185.83,
+    "y": -692.6
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "HI",
+   "designator": "R71",
+   "primitives": [
+    "7b73dfb62470ed11"
+   ],
+   "message": "via sits ON pad R71.2 (net HI) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 69.29,
+    "y": -762.99
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "HI",
+   "designator": "U10",
+   "primitives": [
+    "22069be3043fc06a"
+   ],
+   "message": "via sits ON pad U10.9 (net HI) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 222.01,
+    "y": -692.6
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "BRK",
+   "designator": "U10",
+   "primitives": [
+    "9cfee3e05f91d20a"
+   ],
+   "message": "via sits ON pad U10.13 (net BRK) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 22.01,
+    "y": -692.6
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "BRK",
+   "designator": "R74",
+   "primitives": [
+    "12c9fb7a4a4d78c5"
+   ],
+   "message": "via sits ON pad R74.2 (net BRK) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 191.1,
+    "y": -763.11
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "IA",
+   "designator": "U10",
+   "primitives": [
+    "ce745ad33beca5ed"
+   ],
+   "message": "via sits ON pad U10.6 (net IA) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 223.58,
+    "y": -485.83
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "IB",
+   "designator": "U10",
+   "primitives": [
+    "da1659827fa155ee"
+   ],
+   "message": "via sits ON pad U10.11 (net IB) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 107.09,
+    "y": -672.44
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "AIA",
+   "designator": "U5",
+   "primitives": [
+    "3178dbcefd901782"
+   ],
+   "message": "via sits ON pad U5.1 (net AIA) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -184.65,
+    "y": 370.08
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "AIB",
+   "designator": "R60",
+   "primitives": [
+    "d92a56194ecb9342"
+   ],
+   "message": "via sits ON pad R60.2 (net AIB) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 463.78,
+    "y": -303.94
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "3V3",
+   "designator": "C51",
+   "primitives": [
+    "b07ab490ac72c162"
+   ],
+   "message": "via sits ON pad C51.1 (net 3V3) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -38.98,
+    "y": 446.85
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "BRK",
+   "designator": "U10",
+   "primitives": [
+    "1c26a222db34095d"
+   ],
+   "message": "via sits ON pad U10.2 (net BRK) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 43.86,
+    "y": -515.75
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "A485",
+   "designator": "U7",
+   "primitives": [
+    "46a9ebcff360f18e"
+   ],
+   "message": "via sits ON pad U7.6 (net A485) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 185.43,
+    "y": -19.68
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "B485",
+   "designator": "U7",
+   "primitives": [
+    "7e0ca04d01448aa3"
+   ],
+   "message": "via sits ON pad U7.7 (net B485) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 124.41,
+    "y": -18.9
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "VBUS",
+   "designator": "C36",
+   "primitives": [
+    "77150677120afc30"
+   ],
+   "message": "via sits ON pad C36.1 (net VBUS) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 300.59,
+    "y": 304.33
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "VBUS",
+   "designator": "C23",
+   "primitives": [
+    "0458304ccbe09265"
+   ],
+   "message": "via sits ON pad C23.1 (net VBUS) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 9.61,
+    "y": 430.71
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "VBUS",
+   "designator": "C21",
+   "primitives": [
+    "ece85aac38f57713"
+   ],
+   "message": "via sits ON pad C21.1 (net VBUS) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 53.54,
+    "y": 210.63
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "VBUS",
+   "designator": "C24",
+   "primitives": [
+    "1faba8ef60d83549"
+   ],
+   "message": "via sits ON pad C24.1 (net VBUS) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -3.74,
+    "y": -422.83
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "GND",
+   "designator": "R41",
+   "primitives": [
+    "3c9d9d249f9147e9"
+   ],
+   "message": "via sits ON pad R41.2 (net GND) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -27.95,
+    "y": 215.75
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "GND",
+   "designator": "R41",
+   "primitives": [
+    "d4f3480d26c1c496"
+   ],
+   "message": "via sits ON pad R41.2 (net GND) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -27.95,
+    "y": 246.06
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "GND",
+   "designator": "R41",
+   "primitives": [
+    "f905993ceb20e11c"
+   ],
+   "message": "via sits ON pad R41.2 (net GND) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -27.95,
+    "y": 276.38
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "GND",
+   "designator": "R41",
+   "primitives": [
+    "5be582027a86323c"
+   ],
+   "message": "via sits ON pad R41.2 (net GND) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -27.95,
+    "y": 306.69
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "GND",
+   "designator": "R42",
+   "primitives": [
+    "4266c6e89a299801"
+   ],
+   "message": "via sits ON pad R42.2 (net GND) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -241.73,
+    "y": 99.21
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "GND",
+   "designator": "R42",
+   "primitives": [
+    "c34007443203347a"
+   ],
+   "message": "via sits ON pad R42.2 (net GND) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -215.35,
+    "y": 91.73
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "GND",
+   "designator": "R42",
+   "primitives": [
+    "10298341ef623ff0"
+   ],
+   "message": "via sits ON pad R42.2 (net GND) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -236.22,
+    "y": 72.83
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "GND",
+   "designator": "D1",
+   "primitives": [
+    "cd53dbcb0f7e1eab"
+   ],
+   "message": "via sits ON pad D1.2 (net GND) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 130.71,
+    "y": 294.49
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "GND",
+   "designator": "U2",
+   "primitives": [
+    "d5ff96ce95563bd7"
+   ],
+   "message": "via sits ON pad U2.1 (net GND) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 138.58,
+    "y": 321.26
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "GND",
+   "designator": "U2",
+   "primitives": [
+    "d72f5c005ef664b3"
+   ],
+   "message": "via sits ON pad U2.9 (net GND) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 218.9,
+    "y": 255.12
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "GND",
+   "designator": "U2",
+   "primitives": [
+    "f65a9c0653f49eab"
+   ],
+   "message": "via sits ON pad U2.9 (net GND) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 218.9,
+    "y": 284.25
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "GND",
+   "designator": "C34",
+   "primitives": [
+    "6eeca1ba63f45678"
+   ],
+   "message": "via sits ON pad C34.2 (net GND) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -187.4,
+    "y": -537.01
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "GND",
+   "designator": "C36",
+   "primitives": [
+    "a9596bf93b3edf15"
+   ],
+   "message": "via sits ON pad C36.2 (net GND) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 341.73,
+    "y": 450
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "GND",
+   "designator": "C1",
+   "primitives": [
+    "4c31c4f677bd163e"
+   ],
+   "message": "via sits ON pad C1.2 (net GND) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 629.9,
+    "y": -8.4
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "GND",
+   "designator": "C2",
+   "primitives": [
+    "ccfa87a3d83163c5"
+   ],
+   "message": "via sits ON pad C2.2 (net GND) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 628,
+    "y": -273.4
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "GND",
+   "designator": "C3",
+   "primitives": [
+    "363949710fe39ea1"
+   ],
+   "message": "via sits ON pad C3.2 (net GND) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 161.81,
+    "y": -403.54
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "GND",
+   "designator": "C71",
+   "primitives": [
+    "14d82cc8210fb37e"
+   ],
+   "message": "via sits ON pad C71.2 (net GND) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 65,
+    "y": -352.4
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "GND",
+   "designator": "C29",
+   "primitives": [
+    "3c55d5fac489465a"
+   ],
+   "message": "via sits ON pad C29.2 (net GND) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -103.3,
+    "y": -494.7
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "GND",
+   "designator": "C73",
+   "primitives": [
+    "f3ff55ea71e608e5"
+   ],
+   "message": "via sits ON pad C73.2 (net GND) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -103.3,
+    "y": -615.5
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "GND",
+   "designator": "U7",
+   "primitives": [
+    "f9b1053786ca06a3"
+   ],
+   "message": "via sits ON pad U7.5 (net GND) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 224.8,
+    "y": -71.65
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "GND",
+   "designator": "C9",
+   "primitives": [
+    "9cd58d43cb644b82"
+   ],
+   "message": "via sits ON pad C9.2 (net GND) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 628,
+    "y": -340.7
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "GND",
+   "designator": "U10",
+   "primitives": [
+    "7275102a1f41dbb4"
+   ],
+   "message": "via sits ON pad U10.12 (net GND) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 85.83,
+    "y": -714.45
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "GND",
+   "designator": "C51",
+   "primitives": [
+    "10efcbe511af49dc"
+   ],
+   "message": "via sits ON pad C51.2 (net GND) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -37.8,
+    "y": 378.35
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "GND",
+   "designator": "J1",
+   "primitives": [
+    "06f986fbabb372eb"
+   ],
+   "message": "via sits ON pad J1.6 (net GND) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -169.69,
+    "y": -698.03
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "GND",
+   "designator": "J1",
+   "primitives": [
+    "970528a719debe54"
+   ],
+   "message": "via sits ON pad J1.6 (net GND) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -146.6,
+    "y": -717.5
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "A485",
+   "designator": "R62",
+   "primitives": [
+    "63ab1ef7a18110a2"
+   ],
+   "message": "via sits ON pad R62.1 (net A485) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 67.32,
+    "y": 406.5
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "UL",
+   "designator": "U4",
+   "primitives": [
+    "36b8ecd18c98d619"
+   ],
+   "message": "via sits ON pad U4.6 (net UL) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -60.63,
+    "y": 25.39
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "U",
+   "designator": "TP1",
+   "primitives": [
+    "9d40c7e1363126ca"
+   ],
+   "message": "via sits ON pad TP1.1 (net U) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -647.64,
+    "y": 335.43
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "U",
+   "designator": "TP1",
+   "primitives": [
+    "6d0fe3a44947c7e2"
+   ],
+   "message": "via sits ON pad TP1.1 (net U) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -677.17,
+    "y": 335.43
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "U",
+   "designator": "TP1",
+   "primitives": [
+    "99067d87b85e2ced"
+   ],
+   "message": "via sits ON pad TP1.1 (net U) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -647.64,
+    "y": 366.14
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "U",
+   "designator": "TP1",
+   "primitives": [
+    "2c555bc341f2f50e"
+   ],
+   "message": "via sits ON pad TP1.1 (net U) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -677.17,
+    "y": 366.14
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "V",
+   "designator": "TP2",
+   "primitives": [
+    "6061b174755febe0"
+   ],
+   "message": "via sits ON pad TP2.1 (net V) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -746.46,
+    "y": 87.8
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "V",
+   "designator": "TP2",
+   "primitives": [
+    "f6d21a0d95b46814"
+   ],
+   "message": "via sits ON pad TP2.1 (net V) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -778.74,
+    "y": 87.8
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "V",
+   "designator": "TP2",
+   "primitives": [
+    "2181d1506e498264"
+   ],
+   "message": "via sits ON pad TP2.1 (net V) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -778.74,
+    "y": 56.3
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "V",
+   "designator": "TP2",
+   "primitives": [
+    "a3d3c0665d37691c"
+   ],
+   "message": "via sits ON pad TP2.1 (net V) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -778.74,
+    "y": 24.8
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "W",
+   "designator": "TP3",
+   "primitives": [
+    "06335dec4bc241c8"
+   ],
+   "message": "via sits ON pad TP3.1 (net W) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -648.82,
+    "y": -171.65
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "W",
+   "designator": "TP3",
+   "primitives": [
+    "e7857d378c96eeb1"
+   ],
+   "message": "via sits ON pad TP3.1 (net W) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -677.95,
+    "y": -171.65
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "W",
+   "designator": "TP3",
+   "primitives": [
+    "ce51417734558dc0"
+   ],
+   "message": "via sits ON pad TP3.1 (net W) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -677.95,
+    "y": -201.57
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "W",
+   "designator": "TP3",
+   "primitives": [
+    "9d4d1862e1ee7c6c"
+   ],
+   "message": "via sits ON pad TP3.1 (net W) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -681.89,
+    "y": -229.53
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "U",
+   "designator": "TP1",
+   "primitives": [
+    "4633bf268ea189e2"
+   ],
+   "message": "via sits ON pad TP1.1 (net U) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -576.38,
+    "y": 227.56
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "U",
+   "designator": "TP1",
+   "primitives": [
+    "fc2addbf53c3984d"
+   ],
+   "message": "via sits ON pad TP1.1 (net U) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -576.38,
+    "y": 260.63
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "U",
+   "designator": "TP1",
+   "primitives": [
+    "9855515d540e1d9f"
+   ],
+   "message": "via sits ON pad TP1.1 (net U) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -576.38,
+    "y": 293.7
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "U",
+   "designator": "TP1",
+   "primitives": [
+    "edc4f7eb8ac8cd33"
+   ],
+   "message": "via sits ON pad TP1.1 (net U) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -576.38,
+    "y": 326.77
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "U",
+   "designator": "TP1",
+   "primitives": [
+    "e8d11fb7e2eb253f"
+   ],
+   "message": "via sits ON pad TP1.1 (net U) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -605.91,
+    "y": 227.56
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "U",
+   "designator": "TP1",
+   "primitives": [
+    "dd09ae0bb243d298"
+   ],
+   "message": "via sits ON pad TP1.1 (net U) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -605.91,
+    "y": 260.63
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "U",
+   "designator": "TP1",
+   "primitives": [
+    "3628b46bbb7794a3"
+   ],
+   "message": "via sits ON pad TP1.1 (net U) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -605.91,
+    "y": 293.7
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "U",
+   "designator": "TP1",
+   "primitives": [
+    "fd8e605af7cebd05"
+   ],
+   "message": "via sits ON pad TP1.1 (net U) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -605.91,
+    "y": 326.77
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "V",
+   "designator": "Q3",
+   "primitives": [
+    "3481821884c58d43"
+   ],
+   "message": "via sits ON pad Q3.2 (net V) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -638.19,
+    "y": 23.62
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "V",
+   "designator": "Q3",
+   "primitives": [
+    "1edc844236ad558d"
+   ],
+   "message": "via sits ON pad Q3.1 (net V) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -638.19,
+    "y": 77.17
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "V",
+   "designator": "TP2",
+   "primitives": [
+    "87bfd3542593f56c"
+   ],
+   "message": "via sits ON pad TP2.1 (net V) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -669.29,
+    "y": -29.92
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "V",
+   "designator": "TP2",
+   "primitives": [
+    "b8ff9960fd16d5e6"
+   ],
+   "message": "via sits ON pad TP2.1 (net V) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -669.29,
+    "y": -3.15
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "V",
+   "designator": "TP2",
+   "primitives": [
+    "16f0dfd061f85922"
+   ],
+   "message": "via sits ON pad TP2.1 (net V) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -669.29,
+    "y": 23.62
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "V",
+   "designator": "TP2",
+   "primitives": [
+    "362a4f0e1bc0029a"
+   ],
+   "message": "via sits ON pad TP2.1 (net V) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -669.29,
+    "y": 50.39
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "W",
+   "designator": "Q5",
+   "primitives": [
+    "253159a09ca8a656"
+   ],
+   "message": "via sits ON pad Q5.1 (net W) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -576.38,
+    "y": -177.17
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "W",
+   "designator": "TP3",
+   "primitives": [
+    "c0ca2e8d726f86c4"
+   ],
+   "message": "via sits ON pad TP3.1 (net W) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -576.38,
+    "y": -206.69
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "W",
+   "designator": "TP3",
+   "primitives": [
+    "0fac5fa9b87322f6"
+   ],
+   "message": "via sits ON pad TP3.1 (net W) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -576.38,
+    "y": -235.83
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "W",
+   "designator": "TP3",
+   "primitives": [
+    "0bab04f1bcfd30c9"
+   ],
+   "message": "via sits ON pad TP3.1 (net W) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -605.91,
+    "y": -177.17
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "W",
+   "designator": "TP3",
+   "primitives": [
+    "9f9f635bd7fb4da7"
+   ],
+   "message": "via sits ON pad TP3.1 (net W) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -605.91,
+    "y": -210.24
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "W",
+   "designator": "TP3",
+   "primitives": [
+    "8f823f54357c1b47"
+   ],
+   "message": "via sits ON pad TP3.1 (net W) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -605.91,
+    "y": -243.31
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "U",
+   "designator": "TP1",
+   "primitives": [
+    "a2f7434037b849a4"
+   ],
+   "message": "via sits ON pad TP1.1 (net U) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -683.07,
+    "y": 303.94
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "U",
+   "designator": "TP1",
+   "primitives": [
+    "49584a3d2b3429de"
+   ],
+   "message": "via sits ON pad TP1.1 (net U) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -683.07,
+    "y": 272.44
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "V",
+   "designator": "TP2",
+   "primitives": [
+    "60b9b8d1b478dde8"
+   ],
+   "message": "via sits ON pad TP2.1 (net V) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -778.74,
+    "y": -6.69
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "W",
+   "designator": "TP3",
+   "primitives": [
+    "922b4381f2e053b5"
+   ],
+   "message": "via sits ON pad TP3.1 (net W) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -605.91,
+    "y": -276.38
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "W",
+   "designator": "TP3",
+   "primitives": [
+    "3d3fbd3ea6624be8"
+   ],
+   "message": "via sits ON pad TP3.1 (net W) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -576.38,
+    "y": -276.38
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "U",
+   "designator": "TP1",
+   "primitives": [
+    "065cdd9e10e3599a"
+   ],
+   "message": "via sits ON pad TP1.1 (net U) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -683.07,
+    "y": 240.94
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "U",
+   "designator": "TP1",
+   "primitives": [
+    "41ef861b8f44530e"
+   ],
+   "message": "via sits ON pad TP1.1 (net U) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -683.07,
+    "y": 209.45
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "U",
+   "designator": "TP1",
+   "primitives": [
+    "2b75fed7a779ec3b"
+   ],
+   "message": "via sits ON pad TP1.1 (net U) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -683.07,
+    "y": 177.95
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "V",
+   "designator": "TP2",
+   "primitives": [
+    "ceb9ea79c016bfb0"
+   ],
+   "message": "via sits ON pad TP2.1 (net V) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -778.74,
+    "y": -38.19
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "V",
+   "designator": "TP2",
+   "primitives": [
+    "77c0b3a76318b8c3"
+   ],
+   "message": "via sits ON pad TP2.1 (net V) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -778.74,
+    "y": -69.69
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "V",
+   "designator": "TP2",
+   "primitives": [
+    "fa3b317186bcb374"
+   ],
+   "message": "via sits ON pad TP2.1 (net V) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -778.74,
+    "y": -101.18
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "W",
+   "designator": "TP3",
+   "primitives": [
+    "3ac5d3caf7cbee88"
+   ],
+   "message": "via sits ON pad TP3.1 (net W) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -693.7,
+    "y": -259.45
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "W",
+   "designator": "TP3",
+   "primitives": [
+    "4c18fcf1ca0391b2"
+   ],
+   "message": "via sits ON pad TP3.1 (net W) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -693.7,
+    "y": -290.94
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "W",
+   "designator": "TP3",
+   "primitives": [
+    "08ff5f2da0d70ea0"
+   ],
+   "message": "via sits ON pad TP3.1 (net W) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -693.7,
+    "y": -322.44
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "W",
+   "designator": "TP3",
+   "primitives": [
+    "2c9b4c22c979d6a1"
+   ],
+   "message": "via sits ON pad TP3.1 (net W) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -681.1,
+    "y": -351.18
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "W",
+   "designator": "TP3",
+   "primitives": [
+    "e2680d8be07079a3"
+   ],
+   "message": "via sits ON pad TP3.1 (net W) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -681.1,
+    "y": -381.5
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "V",
+   "designator": "TP2",
+   "primitives": [
+    "cb4f8112ad4e5a5a"
+   ],
+   "message": "via sits ON pad TP2.1 (net V) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -762.6,
+    "y": 110.63
+   }
+  },
+  {
+   "type": "via-in-pad",
+   "level": "WARN",
+   "net": "3V3",
+   "designator": "U7",
+   "primitives": [
+    "92331c1f7b60e02f"
+   ],
+   "message": "via sits ON pad U7.8 (net 3V3) \u2014 solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [\u89c4\u8303 \u00a72.3 \u7981\u6b62\u8fc7\u5b54\u6253\u5728\u710a\u76d8\u4e0a \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 75,
+    "y": -33.5
+   }
+  },
+  {
+   "type": "fiducial-missing",
+   "level": "INFO",
+   "message": "board has 174 top-layer pads (SMT-scale) but only 0 fiducial(s) (FID*/MARK*) \u2014 SMT wants \u22653 non-collinear 1mm marks (JLC panel rails add their own; local marks needed for fine-pitch) [\u89c4\u8303 \u00a79 Mark\u70b9\u8bbe\u8ba1 \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "floating-track-island",
+   "level": "WARN",
+   "net": "WL",
+   "layer": 16,
+   "primitives": [
+    "02f0df2d04fafd4d",
+    "64d14743f1835bcf",
+    "6e69989fc22443e0"
+   ],
+   "message": "island of 3 connected track(s) anchors to NO pad \u2014 an entire floating copper group (dangling-end can't see it: members anchor each other); wire it to a pad or delete it (`pcb track-delete --ids \u2026`)",
+   "at": {
+    "x": -15.55,
+    "y": -127.07
+   }
+  },
+  {
+   "type": "power-not-poured",
+   "level": "WARN",
+   "net": "VBUS",
+   "message": "power net VBUS (17 pads) has no copper pour/plane \u2014 power should be poured, not carried by thin tracks: `pcb pour-fit --net VBUS` (2-layer) or `pcb power-planes` (4-layer) [\u89c4\u8303 \u00a75.2 \u94fa\u94dc\u7b56\u7565 \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "power-not-poured",
+   "level": "WARN",
+   "net": "VCC_BYPASS",
+   "message": "power net VCC_BYPASS (2 pads) has no copper pour/plane \u2014 power should be poured, not carried by thin tracks: `pcb pour-fit --net VCC_BYPASS` (2-layer) or `pcb power-planes` (4-layer) [\u89c4\u8303 \u00a75.2 \u94fa\u94dc\u7b56\u7565 \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "power-not-poured",
+   "level": "WARN",
+   "net": "VREF",
+   "message": "power net VREF (4 pads) has no copper pour/plane \u2014 power should be poured, not carried by thin tracks: `pcb pour-fit --net VREF` (2-layer) or `pcb power-planes` (4-layer) [\u89c4\u8303 \u00a75.2 \u94fa\u94dc\u7b56\u7565 \u2014 pcb-design-rules.md]"
+  },
+  {
+   "type": "width-under-spec",
+   "level": "WARN",
+   "net": "3V3",
+   "primitives": [
+    "77cc111631c9f072"
+   ],
+   "widths": [
+    6,
+    9.84
+   ],
+   "message": "power net 3V3: 13 track(s) below the power-branch spec width 9.84 mil (thinnest 6 mil) \u2014 widen for current capacity (route-short sizes by role; pour it instead, or --width-power to override) [\u89c4\u8303 \u00a71.2 \u63a8\u8350\u7ebf\u5bbd \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -246.65,
+    "y": -489.17
+   }
+  },
+  {
+   "type": "width-under-spec",
+   "level": "WARN",
+   "net": "GND",
+   "primitives": [
+    "b4ce0e65d5d6d78c"
+   ],
+   "widths": [
+    5,
+    19.69
+   ],
+   "message": "power net GND: 41 track(s) below the gnd spec width 19.7 mil (thinnest 5 mil) \u2014 widen for current capacity (route-short sizes by role; pour it instead, or --width-power to override) [\u89c4\u8303 \u00a71.2 \u63a8\u8350\u7ebf\u5bbd \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 53.66,
+    "y": 425.79
+   }
+  },
+  {
+   "type": "width-under-spec",
+   "level": "WARN",
+   "net": "VBUS",
+   "primitives": [
+    "fd12330d4eff0c49"
+   ],
+   "widths": [
+    9,
+    19.69
+   ],
+   "message": "power net VBUS: 7 track(s) below the high-current spec width 19.7 mil (thinnest 9 mil) \u2014 widen for current capacity (route-short sizes by role; pour it instead, or --width-power to override) [\u89c4\u8303 \u00a71.2 \u63a8\u8350\u7ebf\u5bbd \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": 285.04,
+    "y": 66.36
+   }
+  },
+  {
+   "type": "width-under-spec",
+   "level": "WARN",
+   "net": "VREF",
+   "primitives": [
+    "e3634ca435e773f2"
+   ],
+   "widths": [
+    6,
+    9.84
+   ],
+   "message": "power net VREF: 3 track(s) below the power-branch spec width 9.84 mil (thinnest 6 mil) \u2014 widen for current capacity (route-short sizes by role; pour it instead, or --width-power to override) [\u89c4\u8303 \u00a71.2 \u63a8\u8350\u7ebf\u5bbd \u2014 pcb-design-rules.md]",
+   "at": {
+    "x": -122.31,
+    "y": -250.21
+   }
+  }
+ ],
+ "dfmLimitations": [
+  "pad Q1.5: POLYGON pad geometry is not supported by pcb net-path",
+  "pad Q2.5: POLYGON pad geometry is not supported by pcb net-path",
+  "pad Q3.5: POLYGON pad geometry is not supported by pcb net-path",
+  "pad Q4.5: POLYGON pad geometry is not supported by pcb net-path",
+  "pad Q5.5: POLYGON pad geometry is not supported by pcb net-path",
+  "pad Q6.5: POLYGON pad geometry is not supported by pcb net-path",
+  "6 pad(s) have captured source shapes unsupported by exact pad-contact inspection"
+ ],
+ "DFMPassed": false,
+ "exportsSHA256": {
+  "FOC-RevB-Pins.csv": "b78aac7745ee089129e36d8f81c76a76e5fbaf30da2bb02b883dea171c234fc3",
+  "FOC-RevB-BOM.csv": "cc8f9468dd49f48576f0d895006ab0cfaebf78fb91ac823b80aad77c9acc4291",
+  "FOC-RevB-Placement.csv": "10ac1c74cf58266672b7d065d537e567f0051badb559673b5e3b1d47daf1f006",
+  "FOC-RevB-layout.png": "db6862fe19927e09d2aac28195039a46fa6e41425d17605c223bca1399a5bcc0",
+  "FOC-RevB-top.png": "483991ec80f1aa6b6a3219d446bb06611b50d264d74e998be1c8241d8a12aa0a",
+  "FOC-RevB-bottom.png": "23c54f1db4ff7ebd60da38fc2b54932d75e79cb3d7219dd46983e097ebf67860",
+  "FOC-RevB.pdf": "26a5ee0b2fbbd5442f16c36fa5d7f4ed5d92947cce8411743421f895bcd55fee",
+  "FOC-RevB.svg": "320df8ea5d48f56b2a6e97e46cd62433fe273dfa8411281ccc4ed99353abcf81",
+  "FOC-RevB-L2.png": "07330c464dd23a33badbba827352bf0a5a704f99af53193e17ac025cf5e0a909",
+  "FOC-RevB.epro2": "9dc23b0db3dca86d4beb087a217b8a0ff16bc7c3cd02b4004b30436f866d843a"
+ },
+ "GVH": [
+  {
+   "measurementPathKind": "exact-centerline",
+   "connected": true,
+   "net": "GVH",
+   "from": "Q3.4",
+   "to": "R45.2",
+   "waypointOrder": [
+    "Q3.4",
+    "R45.2"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "layerSequence": [
+    1,
+    2
+   ],
+   "widthsMil": [
+    10,
+    12
+   ],
+   "minWidthMil": 10,
+   "maxWidthMil": 12,
+   "viaCount": 1,
+   "primitiveCount": 3,
+   "lengthMil": 110.6343,
+   "turnCount": 0,
+   "path": [
+    {
+     "kind": "pad",
+     "primitiveId": "5cae21d45a63ed93e15",
+     "ref": "Q3.4",
+     "layer": 1,
+     "at": {
+      "x": -641.5,
+      "y": -77.4
+     }
+    },
+    {
+     "kind": "track",
+     "primitiveId": "05d7533a391e4cb4",
+     "layer": 1,
+     "widthMil": 12,
+     "start": {
+      "x": -646.07,
+      "y": -72.83
+     },
+     "end": {
+      "x": -702.76,
+      "y": -72.83
+     }
+    },
+    {
+     "kind": "via",
+     "primitiveId": "3f1faf45be18ce94",
+     "at": {
+      "x": -702.76,
+      "y": -72.83
+     }
+    },
+    {
+     "kind": "track",
+     "primitiveId": "64f4320c23263ab5",
+     "layer": 2,
+     "widthMil": 10,
+     "start": {
+      "x": -702.76,
+      "y": -72.83
+     },
+     "end": {
+      "x": -740.9,
+      "y": -34.69
+     }
+    },
+    {
+     "kind": "pad",
+     "primitiveId": "8db925f3e0e72f04e7",
+     "ref": "R45.2",
+     "layer": 2,
+     "at": {
+      "x": -740.9,
+      "y": -27.4
+     }
+    }
+   ],
+   "legs": [
+    {
+     "from": "Q3.4",
+     "to": "R45.2",
+     "connected": true,
+     "layers": [
+      1,
+      2
+     ],
+     "widthsMil": [
+      10,
+      12
+     ],
+     "minWidthMil": 10,
+     "maxWidthMil": 12,
+     "viaCount": 1,
+     "primitiveCount": 3,
+     "lengthMil": 110.6343,
+     "turnCount": 0,
+     "path": [
+      {
+       "kind": "pad",
+       "primitiveId": "5cae21d45a63ed93e15",
+       "ref": "Q3.4",
+       "layer": 1,
+       "at": {
+        "x": -641.5,
+        "y": -77.4
+       }
+      },
+      {
+       "kind": "track",
+       "primitiveId": "05d7533a391e4cb4",
+       "layer": 1,
+       "widthMil": 12,
+       "start": {
+        "x": -646.07,
+        "y": -72.83
+       },
+       "end": {
+        "x": -702.76,
+        "y": -72.83
+       }
+      },
+      {
+       "kind": "via",
+       "primitiveId": "3f1faf45be18ce94",
+       "at": {
+        "x": -702.76,
+        "y": -72.83
+       }
+      },
+      {
+       "kind": "track",
+       "primitiveId": "64f4320c23263ab5",
+       "layer": 2,
+       "widthMil": 10,
+       "start": {
+        "x": -702.76,
+        "y": -72.83
+       },
+       "end": {
+        "x": -740.9,
+        "y": -34.69
+       }
+      },
+      {
+       "kind": "pad",
+       "primitiveId": "8db925f3e0e72f04e7",
+       "ref": "R45.2",
+       "layer": 2,
+       "at": {
+        "x": -740.9,
+        "y": -27.4
+       }
+      }
+     ]
+    }
+   ],
+   "scope": "placed pad copper + listed tracks/arcs/vias; copper pours, fills, and PLANE connectivity excluded",
+   "excludedCopper": [
+    "pours",
+    "filled regions",
+    "PLANE layers"
+   ],
+   "limitations": [
+    "does not infer connectivity through copper pours, filled regions, or PLANE layers",
+    "arc primitives are measured on their reconstructed centerlines; ambiguous or unsupported interior contacts make path measurement unknown",
+    "rotated RECT/rounded RECT and OVAL contacts use shape geometry; ELLIPSE, NGON, and pad-to-pad contacts use conservative inscribed geometry that may miss edge landings but cannot invent them",
+    "vias are modeled as through vias because pcb.via.list exposes no blind/buried layer pair",
+    "direct via-on-pad overlap is not treated as connected; a listed track/arc stub must bridge the pad and via"
+   ]
+  },
+  {
+   "measurementPathKind": "exact-centerline",
+   "connected": true,
+   "net": "GVH",
+   "from": "Q3.4",
+   "to": "R51.1",
+   "waypointOrder": [
+    "Q3.4",
+    "R51.1"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "layerSequence": [
+    1,
+    2
+   ],
+   "widthsMil": [
+    10,
+    12
+   ],
+   "minWidthMil": 10,
+   "maxWidthMil": 12,
+   "viaCount": 1,
+   "primitiveCount": 4,
+   "lengthMil": 167.4343,
+   "turnCount": 1,
+   "path": [
+    {
+     "kind": "pad",
+     "primitiveId": "5cae21d45a63ed93e15",
+     "ref": "Q3.4",
+     "layer": 1,
+     "at": {
+      "x": -641.5,
+      "y": -77.4
+     }
+    },
+    {
+     "kind": "track",
+     "primitiveId": "05d7533a391e4cb4",
+     "layer": 1,
+     "widthMil": 12,
+     "start": {
+      "x": -646.07,
+      "y": -72.83
+     },
+     "end": {
+      "x": -702.76,
+      "y": -72.83
+     }
+    },
+    {
+     "kind": "via",
+     "primitiveId": "3f1faf45be18ce94",
+     "at": {
+      "x": -702.76,
+      "y": -72.83
+     }
+    },
+    {
+     "kind": "track",
+     "primitiveId": "64f4320c23263ab5",
+     "layer": 2,
+     "widthMil": 10,
+     "start": {
+      "x": -702.76,
+      "y": -72.83
+     },
+     "end": {
+      "x": -740.9,
+      "y": -34.69
+     }
+    },
+    {
+     "kind": "pad",
+     "primitiveId": "8db925f3e0e72f04e7",
+     "ref": "R45.2",
+     "layer": 2,
+     "at": {
+      "x": -740.9,
+      "y": -27.4
+     }
+    },
+    {
+     "kind": "track",
+     "primitiveId": "ed8ab9b2ee3a3f3f",
+     "layer": 2,
+     "widthMil": 10,
+     "start": {
+      "x": -740.9,
+      "y": -27.4
+     },
+     "end": {
+      "x": -740.9,
+      "y": 29.4
+     }
+    },
+    {
+     "kind": "pad",
+     "primitiveId": "7259eafa28ae7381e8",
+     "ref": "R51.1",
+     "layer": 2,
+     "at": {
+      "x": -740.9,
+      "y": 29.4
+     }
+    }
+   ],
+   "legs": [
+    {
+     "from": "Q3.4",
+     "to": "R51.1",
+     "connected": true,
+     "layers": [
+      1,
+      2
+     ],
+     "widthsMil": [
+      10,
+      12
+     ],
+     "minWidthMil": 10,
+     "maxWidthMil": 12,
+     "viaCount": 1,
+     "primitiveCount": 4,
+     "lengthMil": 167.4343,
+     "turnCount": 1,
+     "path": [
+      {
+       "kind": "pad",
+       "primitiveId": "5cae21d45a63ed93e15",
+       "ref": "Q3.4",
+       "layer": 1,
+       "at": {
+        "x": -641.5,
+        "y": -77.4
+       }
+      },
+      {
+       "kind": "track",
+       "primitiveId": "05d7533a391e4cb4",
+       "layer": 1,
+       "widthMil": 12,
+       "start": {
+        "x": -646.07,
+        "y": -72.83
+       },
+       "end": {
+        "x": -702.76,
+        "y": -72.83
+       }
+      },
+      {
+       "kind": "via",
+       "primitiveId": "3f1faf45be18ce94",
+       "at": {
+        "x": -702.76,
+        "y": -72.83
+       }
+      },
+      {
+       "kind": "track",
+       "primitiveId": "64f4320c23263ab5",
+       "layer": 2,
+       "widthMil": 10,
+       "start": {
+        "x": -702.76,
+        "y": -72.83
+       },
+       "end": {
+        "x": -740.9,
+        "y": -34.69
+       }
+      },
+      {
+       "kind": "pad",
+       "primitiveId": "8db925f3e0e72f04e7",
+       "ref": "R45.2",
+       "layer": 2,
+       "at": {
+        "x": -740.9,
+        "y": -27.4
+       }
+      },
+      {
+       "kind": "track",
+       "primitiveId": "ed8ab9b2ee3a3f3f",
+       "layer": 2,
+       "widthMil": 10,
+       "start": {
+        "x": -740.9,
+        "y": -27.4
+       },
+       "end": {
+        "x": -740.9,
+        "y": 29.4
+       }
+      },
+      {
+       "kind": "pad",
+       "primitiveId": "7259eafa28ae7381e8",
+       "ref": "R51.1",
+       "layer": 2,
+       "at": {
+        "x": -740.9,
+        "y": 29.4
+       }
+      }
+     ]
+    }
+   ],
+   "scope": "placed pad copper + listed tracks/arcs/vias; copper pours, fills, and PLANE connectivity excluded",
+   "excludedCopper": [
+    "pours",
+    "filled regions",
+    "PLANE layers"
+   ],
+   "limitations": [
+    "does not infer connectivity through copper pours, filled regions, or PLANE layers",
+    "arc primitives are measured on their reconstructed centerlines; ambiguous or unsupported interior contacts make path measurement unknown",
+    "rotated RECT/rounded RECT and OVAL contacts use shape geometry; ELLIPSE, NGON, and pad-to-pad contacts use conservative inscribed geometry that may miss edge landings but cannot invent them",
+    "vias are modeled as through vias because pcb.via.list exposes no blind/buried layer pair",
+    "direct via-on-pad overlap is not treated as connected; a listed track/arc stub must bridge the pad and via"
+   ]
+  }
+ ],
+ "release": "Rev B 2026-12-22",
+ "nativeArchive": {
+  "integrity": "CRC and all track, fill, via, region, pour and silk ring IDs checked",
+  "importTested": false
+ }
+}
