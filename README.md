@@ -1,95 +1,64 @@
-# 三相 FOC 驱动板 · Rev B
+# 硬件工程仓库（嘉立创 EDA `.eprj3` 框架）
 
-2026-12-22 · 首板工程定版 · Ø42 mm · 六层 · 3S～6S。已完成布线与原生 DRC。**下单前需核对板厂工艺和 CAM 预览。连续 10 A、32 V 输入及回生工况尚未实测。**
+本仓库基于 **嘉立创 EDA 专业版 `.eprj3` 文件夹化工程格式** 管理多块硬件板卡，沉淀跨板卡复用的元器件选型库与 PCB 绘制规范，确保后续新建板卡与改板迭代可快速复用、目录清爽。
 
-[嘉立创 EDA 专业版工程](FOC-RevB.epro2) · [七页原理图](FOC-RevB.pdf) · [采购 BOM](FOC-RevB-BOM.csv) · [逐脚网表](FOC-RevB-Pins.csv) · [器件坐标](FOC-RevB-Placement.csv) · [检查记录](FOC-RevB-checks.json)
+---
 
-![双面布局示意，底面按装配方向镜像](FOC-RevB-layout.png)
+## 1. 仓库目录结构
 
-[顶层原图](FOC-RevB-top.png) · [底层原图](FOC-RevB-bottom.png) · [L2 地平面回读图](FOC-RevB-L2.png) · [辅助矢量图](FOC-RevB.svg)。图像和坐标表仅用于复核。工程包未包含 Gerber、钻孔文件或贴片机专用坐标。
+```text
+.
+├── AGENTS.md                        # AI/Codex 自动加载的仓库级硬件设计指令
+├── README.md                        # 仓库总览、框架规范与板卡索引（本文件）
+├── .gitignore                       # 屏蔽备份、缓存、单文件包与临时调试文件
+├── .gitattributes
+├── standards/                       # 跨板卡复用基线
+│   ├── component-library.md         # 优选元器件选型库（立创料号/型号/封装/避坑）
+│   └── design-rules.md              # 原理图、PCB、工艺与验收硬性规范
+└── boards/                          # 各板卡独立目录
+    └── <board-slug>/                # 例如 foc-revb
+        ├── README.md                # 本板规格、下单复核清单与测试说明
+        ├── <ProjectName>/           # 立创 .eprj3 文件夹工程（仅保留最基本源文件）
+        │   ├── <ProjectName>.eprj3  # 工程索引（文件名与目录名及 JSON name 一致）
+        │   ├── sch/                 # 原理图源文件（.esch2 / .ecfg）
+        │   ├── pcb/                 # PCB 源文件（.epcb2）
+        │   └── panel/               # 拼板源文件（.epan2）
+        └── docs/                    # 本板查阅与维护文档（PDF/CSV/JSON/PNG/SVG）
+```
 
-## 下单复核
+---
 
-1. 从 PCB1 生成生产文件。确认板框为 Ø42 mm，四个 Ø2.70 mm 安装孔按非金属化开孔加工，孔心为 (±12.3744, ±12.3744) mm 的四种组合，中心距板心 17.50 mm。检查孔是否贯穿，以及螺钉、垫片和安装柱是否避开铜线。孔周正反面丝印环外径 4.20 mm、内径 3.80 mm，线宽 0.20 mm。丝印环不承担绝缘功能。
-2. 全板 368 个过孔，钻孔 12 mil、外径 20 mil（0.3048 / 0.5080 mm）。TP1～3、MOS 和部分小焊盘使用盘中孔。按[板厂盘中孔工艺说明](https://jlcpcb.com/help/article/via-in-pad-pofv-guide)确认树脂塞孔、磨平并盖铜（POFV），复核 12 mil 钻径和 4 mil 单边孔环。若只提供普通盖油，先暂停下单。检查焊盘阻焊、钢网、XT30 插接方向和三相线焊盘开窗。
-3. 按顶层、Inner1、Inner2、Inner3、Inner4、底层顺序检查生产预览。L2 是连续 GND 平面，只有焊盘、孔及必要避空，无走线。L3 以 VDRV 为主，L4 以 3V3 为主并有 VBUS 实铜，L5 含 GND 和信号。核实铜厚和最小线距，不能直接切换到厚铜工艺。自动贴片时与板厂确认拼板工艺边和基准点。
-4. 七页原理图严格 DRC 与桥接检查通过。PCB 保存重载后原生 DRC 0 项，独立铜图检查覆盖 367 脚和 64 个有名网络，未发现断网、跨网短路或焊盘重叠。辅助 DFM 报告 0 错误、308 条警告，其中 138 条涉及盘中孔。需关注支路线宽、去耦距离、并行耦合、R31 和 R54 的丝印裁切。WL 浮岛提示已按两端过孔核实连通。六个 MOS 异形焊盘另按实际多边形核验。原生 DRC 不包含板厂 CAM 与装配放行。
+## 2. 板卡索引
 
-## 功率与采样
+| 板卡 | 规格 | 状态 | 工程入口 | 查阅文档 |
+| --- | --- | --- | --- | --- |
+| [FOC Rev B](boards/foc-revb/README.md) | Ø42 mm · 六层 · 3S～6S 三相 FOC 驱动板 | 首板定版（原生 DRC 0，待实测 10 A / 32 V） | [FOC-RevB.eprj3](boards/foc-revb/FOC-RevB/FOC-RevB.eprj3) | [docs/](boards/foc-revb/docs/) |
 
-- U4 使用 [FD6288T](https://datasheet.lcsc.com/lcsc/2411011654_Fortior-Tech-FD6288T_C97683.pdf)，驱动通道 1/2/3 对应 W/V/U，TP1/2/3 对应 U/V/W。Q1/Q3/Q5 在顶面，Q2/Q4/Q6 在底面。U/V/W 的功率铜各有 22/23/24 个过孔，各含 9 个出线盘中孔。U4 的 VS 引脚走相节点参考支路。Q3.4 的 GVH 经一个过孔接到底面 R45.2、R51.1。
-- R46/R52 已移出 SV 大电流通道，Q4 源极经底面实铜接 R42。两路 [INA181A1](https://www.ti.com/lit/ds/symlink/ina181.pdf) 的负端单独引到分流电阻地端铜，底层局部禁铺。R41/R42 使用[毫欧 C841787](https://item.szlcsc.com/899651.html)，2512、3 mΩ、±1%、2 W。标称增益 20 V/V，对应 60 mV/A。按 3.3 V 参考分压，硬件窗口约 0.275～3.025 V，理想动作点约 ±22.9 A，不能靠此保护限制 10 A。固件另设限流、故障锁停和热保护。
-- [MGC031N06L](https://datasheet.lcsc.com/datasheet/pdf/003e56adc212b4079d6633f1b0eb6043.pdf?productCode=C49242752) 耐压 60 V。[SMBJ33AHR5G](https://www.lcsc.com/zh-TW/product-detail/ESD-and-Surge-Protection-TVS-ESD_Taiwan-Semiconductor-SMBJ33AHR5G_C2444951.html) 规定脉冲下钳位值为 53.3 V。应实测热插拔、制动回馈和换相尖峰，核实母线储能、电源吸收能力和 MOS 裕量。
-- [LM5017](https://www.ti.com/lit/ds/symlink/lm5017.pdf) 配 68 µH 输出约 7 V。[TPS62172](https://www.ti.com/lit/ds/symlink/tps62172.pdf) 配 2.2 µH 产生 3.3 V。主控距两颗降压芯片中心约 10.55 / 19.60 mm。Y1 为 3225 四脚 25 MHz、CL 12 pF，C7/C8 各 18 pF。固件须匹配时钟及三相通道。
-- 首次上电用限流电源，先断开电机、禁止 PWM，验证 VDRV、3.3 V、纹波、采样中点和 BRK。再核对自举电压、死区、VGS 与 VDS 波形，逐步加负载检查过孔、MOS、分流电阻、母线和连接器温升。
+---
 
-<details>
-<summary>历史资料 · 2026-12-18 Rev A，器件和价格仅适用于旧版</summary>
+## 3. 框架核心规范（维护必读）
 
-# 24 V 三相 FOC 驱动板 · Rev A
+详细条款见 [`standards/design-rules.md`](standards/design-rules.md) 与 [`standards/component-library.md`](standards/component-library.md)，核心规则汇总如下：
 
-2026-12-18 原理图评审版。用嘉立创 EDA 专业版打开 [文件夹工程](New%20Project_2026-12-18_16-29-21/New%20Project_2026-12-18_16-29-21.eprj3)。工程目录和索引同名，复制时一起保留。PCB1 与初始工程相同，没有布局和走线。
+1. **统一 `.eprj3` 工程格式**：
+   - 所有工程均采用嘉立创专业版文件夹格式（`.eprj3`），方便 Git diff、脚本检查与 AI 协同。
+   - 工程目录名、`.eprj3` 索引文件名、`.eprj3` JSON 内的 `"name"` 字段三者必须一致。
+   - 仓库内仅保留最基本的工程源文件（`.eprj3`、`sch/`、`pcb/`、`panel/`），**不提交** `*_backup/`、`*.epro2`、`*-source.zip`、`.work/`、`.easyeda/` 及过程调试文件。
+2. **选型优先复用**：
+   - 新板卡默认沿用 [`standards/component-library.md`](standards/component-library.md) 中已验证的主控、电源、栅驱、MOS、采样、通信、保护与 0603 阻容料号。
+   - 禁止凭印象混用同名不同厂料号（如 FD6288T 须用峰岹 `C97683`，严禁混用杰盛微 `C5804616`）；未确认参数不得猜测。
+3. **原理图与 PCB 硬性要求**：
+   - 原理图按功能分页、优先用立创自带库；母线储能电容分行矩阵排列，Buck 器件分区留距。
+   - PCB **禁止自动布线、禁止直角走线、禁止放宽规则消 DRC**；默认全板 **12/20 mil 过孔**；六层板保持 L2 为完整 GND 平面；盘中孔须核验板厂 POFV 树脂塞孔盖铜工艺。
+4. **文档隔离与验收门禁**：
+   - 导出给维护与打板复核用的 PDF、BOM、网表、坐标、检查 JSON 与预览图统一放入对应板卡的 `docs/` 目录，禁止堆放根目录。
+   - 每次定版/提交前，必须经过**保存 → 重载 → 原生 DRC 0 → 逐脚网表核对**，并将检查结果写入 `docs/*-checks.json`。
 
-[七页原理图 PDF](FOC-RevA.pdf) · [采购 BOM 与价格](FOC-BOM.csv) · [逐脚网表](FOC-Pins.csv) · [检查记录](FOC-checks.json)
+---
 
-## 适用范围
+## 4. 新建或迭代板卡流程
 
-目标是 24 V、3S～6S 电池供电的多电机平台。首板优先验证截图电机，先限制电流。没有验证 40 V 连续工作、额定或峰值相电流、温升、扭矩、EMC 和安装空间。**当前不能直接投板或接满功率电池测试。**
-
-| 页 | 功能 | 关键器件及设计 |
-|---|---|---|
-| 01 | 主控与 SWD | U1 AT32F402CCT7，Y1 为 5032 两脚 8 MHz 晶体，J1 为 GH 4P |
-| 02 | 母线与电源 | U2 XL7015E1 降至约 7.125 V，U3 AMS1117-3.3 生成 3V3 |
-| 03 | 栅极驱动 | U4 FD6288T 同相六输入，三组独立自举，输入各有 10 kΩ 下拉 |
-| 04 | 三相功率桥 | Q1～Q6 IPD031N06L3 G，10 Ω 栅阻、10 kΩ 栅源下拉，U/V 低侧各 3 mΩ |
-| 05 | 电流与母线采样 | U5/U6 INA181A1，U9 TLV9001 缓冲中点，VBUS 分压 1/16 |
-| 06 | 通信与编码器 | J2 XT30PB(2+2)-M，U7 TP8485E-SR，U8 MT6816CT-STD-R |
-| 07 | 硬件过流保护 | U10 LM339DR，双通道上下限比较，四输出并联接 PB12 |
-
-## IO 与固件约定
-
-按雅特力 [AT32F405/402 数据手册 V2.03 表 9，31～35 页](https://www.arterychip.com/download/DS/DS_AT32F405_402_V2.03_EN.pdf) 的 F402 LQFP48 列选脚。复用号见 [参考手册 V2.01 的 GPIO 复用表，100～102 页](https://www.arterychip.com/download/RM/RM_AT32F402_405_EN_V2.01.pdf)。下表为原理图连接和后续固件配置要求，本次没有写入 MCU 程序。
-
-| U1 脚号 | 端口 | 网络 | 外设与模式 |
-|---|---|---|---|
-| 29、30、31 | PA8、PA9、PA10 | UH、VH、WH | MUX1，TMR1_CH1、CH2、CH3 |
-| 26、27、28 | PB13、PB14、PB15 | UL、VL、WL | MUX1，TMR1_CH1C、CH2C、CH3C |
-| 25 | PB12 | BRK | MUX1，TMR1_BRK，低有效，故障锁停 |
-| 10、11 | PA0、PA1 | IA、IB | 模拟输入，ADC1_IN0、IN1 |
-| 18 | PB0 | VMON | 模拟输入，ADC1_IN8，低速监测 |
-| 12、13 | PA2、PA3 | TX、RX | MUX7，USART2_TX、RX |
-| 19 | PB1 | DIR | 推挽 GPIO，低收高发，等待最后停止位发完再拉低 |
-| 14 | PA4 | CS | 推挽 GPIO，软件片选，空闲高 |
-| 15、16、17 | PA5、PA6、PA7 | SCK、MISO、MOSI | MUX5，SPI1 主机，SCK 经 R64 到 CLK |
-| 34、37 | PA13、PA14 | SWDIO、SWCLK | MUX0，保留下载调试 |
-| 5、6 | PF0、PF1 | XI、XO | HEXT_IN、HEXT_OUT，8 MHz，CL 18 pF，C7/C8 各 30 pF 按约 3 pF 杂散初选 |
-| 7、44 | NRST、PF11/BOOT0 | NRST、BOOT | 复位 RC，BOOT0 下拉，调试口未引出 NRST |
-
-- J1 按库脚号 1～4 顺序接 3V3 参考、SWDIO、SWCLK、GND。5、6 是接地固定片。调试器不能向已供电目标反灌电源。
-- J2 按库脚号 1=A485、2=B485、3=GND、4=VBUS。依据 [艾迈斯接插件图](https://atta.szlcsc.com/upload/public/pdf/source/20220617/8874A8DD1903B9039419E118FC86C593.pdf) 和本工程封装，大端靠信号针为负，远端为正。配线前按实物正负标识和通断复核，不按线色或插头背面左右猜测。A/B 顺序为本项目约定。
-- [TP8485E-SR](https://item.szlcsc.com/95404.html) 为 3.3 V 半双工，最高 250 kbit/s。R62 仅总线两个端点装，其他节点不装。D6 为 SM712。非隔离接口，信号参考地与电源负端共用。
-- 编码器为手焊和成本考虑采用 [MT6816CT-STD-R](https://item.szlcsc.com/3452683.html)，14 位四线 SPI，模式 3，HVPP 直接接 3V3，仅作 SPI 使能。不能插装 AS5047 或三线版 STT。需要同轴径向充磁的一对极磁铁。MCU 先以低速验证角度、奇偶校验、磁场状态与旋向，再标定电角度。
-
-## 电流、保护与电源边界
-
-1. 两只 [INA181A1](https://www.ti.com/product/INA181/part-details/INA181A1IDBVR) 增益 20，3 mΩ × 20 = 60 mV/A。按分流上端相对 GND 为正，输出约为 1.65 V + I × 0.060 V/A。进电机的相电流正方向可能与此相反，固件需校准符号。12 位、3.3 V 时约 13.4 mA/码，±25 A 对应 0.15～3.15 V，为模拟量程估算。
-2. [F402](https://www.arterychip.com/en/product/AT32F402.jsp) 只有一个 ADC。在 U、V 两个低侧同时导通且放大器稳定的窗口内，定时触发连续转换 IA 和 IB，避开死区和开关尖峰。预留两次采样及转换时间。窗口不足时限制调制度或重构采样，按同一符号约定求 IW = −IU − IV。VMON 放在慢速序列，输入 40 V 时约 2.50 V。
-3. R71/R72/R73 为 1k / 10k / 1k，标称阈值 3.025 V 和 0.275 V，折算约 ±22.9 A。它是可见低侧电流的后备停机门限。低侧关断、W 相单独导通、短脉冲、放大器与比较器延迟均有盲区。BRK 需要 TMR1 先配置生效，不能替代快速短路保护和电池端保险。调试时禁止自动重启，验证故障时六路均低，校准零点后再使能输出。
-4. 设计预留的评估工况为 8 A 持续、16 A 短时相电流，待铜厚、环境温度、散热和峰值时间确认。按 16 A 全时流过单个分流器估算为 0.768 W，22.9 A 为 1.57 W，需按 2512 标称 2 W 和板温降额。MOS 导通损耗取决于实际 VGS 与热态电阻，不能拿 [60 V MOS](https://www.infineon.com/part/IPD031N06L3-G) 的 10 V 栅压数据直接计算整板额定电流。XT30 的直流输入电流、相电流、输出轴扭矩须分别核算。
-5. 参考电机铭牌 12～40 V、额定 1.5 A / 0.78 N·m、堵转 4.04 A / 1.95 N·m、11 极对、减速比 8:1。先限流空载测试，核实铭牌电流口径后再设置相电流及热保护。4.04 A 是堵转数据，不能作为常规峰值指令。3 N·m 额定、超过 6 N·m 峰值需要另选电机或传动。更大电机需给出同一轴端的 Kt、效率、相电阻、电感、工作转速、峰值时长和散热条件。
-6. [XL7015](https://www.xlsemi.com/datasheet/XL7015-EN.pdf) 设定 1.25 × (1 + 4.7/1) = 7.125 V，3S 低电量时受约 2 V 压降限制。电池内阻与线损可能使 VDRV 下降，先在 9.6～25.2 V 验证电源和自举余量，再决定欠压点。截图电机低于 12 V 已超铭牌范围。U3 在 150 mA 时约耗散 0.57 W。应验证电感饱和、输入纹波、LDO 稳定性和温升。
-7. [FD6288T](https://www.fortiortech.com/public/upload/files/20200715/2d341911bc1f9e0e2d8e678179c5991b.pdf) 采用外置二极管自举。先充电再调制，保留刷新时间，禁止高侧长期 100% 占空比。初次调试使用限流电源，测高低侧实际 VGS、死区、振铃、关断误导通和 VDS 峰值后才能增加电流。
-
-## 进入 PCB 前的未决项
-
-- **母线保护。** 6S 按每节满电 4.2 V 合计 25.2 V。40 V 为设计上限，现有 [SMBJ40A](https://item.szlcsc.com/279423.html) 在标称峰值脉冲下可钳至 64.5 V，高于 MOS 的 60 V 和 C21 的 63 V，不能保证回灌或热插拔安全。未配制动斩波、反接保护或板载保险。需确定电池或电源吸收回馈能力、外部熔断与预充，复核母线电容纹波和容量，按最大实测瞬态调整 TVS 或提高 MOS 和电容耐压。未闭环前不得按 40 V 工况使用。
-- **孔位与编码器。** 按更正值记录圆板最大 Ø42 mm，4 个 M2.5 每 90° 一个，孔心半径 3.5 mm。相邻孔心仅 4.95 mm。若以 Ø2.7 mm 通孔估算，孔内缘距中心 2.15 mm。U8 的 SOP-8 连引脚约 4.9 × 6 mm，居中时与孔及螺钉头严重冲突。应先核实机械图，调整固定结构或评估独立编码器小板。未建孔、未画板框。
-- **焊接与面积。** 常规阻容 0805，母线瓷片 1206，分流 2512，MOS 为 TO-252。LQFP48、TSSOP20 可拖焊，TO-252 散热片需预热并检查润湿。预计需双面装配，尚未证明 Ø42 mm 可容纳。TP1/TP2/TP3 分别接 U/V/W，沿用库件 C9900000335，嵌入封装单个顶层矩形铜焊盘约 1.80 × 6.20 mm，阻焊单边扩展约 0.05 mm。保留转 PCB、排除采购，后续核实导线线径、应力释放、开窗和钢网。分流两端 Kelvin 单独引回，不能让采样地共用大电流回流路径。
-
-## 成本与复核
-
-2026-12-18 按立创商城页面价字段乘单板用量，35 种采购料、100 件，含 R62。34 种有价料合计 **38.5353 元**，另加 6 × IPD031N06L3 G 的询价。没有计入 PCB、运费、起订量、线束及磁铁。页面价可能是阶梯价，7 种料的页面库存字段为零，包含 U4、U8、R41/R42，详见 BOM。未确认实际可购性。[主控](https://item.szlcsc.com/23141525.html) 8.21 元、[编码器](https://item.szlcsc.com/3452683.html) 10.87 元、[XT30](https://item.szlcsc.com/3596557.html) 2.13 元，三项已达 21.21 元。保留指定主控和接插件时，20 元目标需要重新询价并评估更低价四线 SPI 编码器与 MOS，不应通过降低耐压或删除保护来凑预算。
-
-专业版 4.1.128、EasyEDA Agent 1.14.0。对每页执行 sch save、doc reload、sch list、sch bridge-check、sch check、sch drc --strict 并重新导出。逐脚比对 321 脚，302 个有网连接、19 个明确 NC，共 58 网，无单端网。所有符号脚号集合与工程内封装焊盘号集合一致。严格原生 DRC 0 错 0 警告。辅助 sch check 对前六页在 A4 右下角固定预留区报告 47 项 titleblock-overlap，具体对象与摘要在 FOC-checks.json 和 .work/check1.json～check7.json。原生图签已隐藏，sheet-geometry 回读确认实际没有保留区；这些提示来自检查器固定的图签区域，与当前图面不同步。所有页面均无越界、短路、悬空脚或布线几何错误。恢复显示原生图签前需重排。保存重载、图面和连接检查均不代替电气测试。
-
-</details>
+1. 在 `boards/` 下新建目录，例如 `boards/<new-board>/`，并在其下创建 `docs/` 与同名 `.eprj3` 工程目录 `boards/<new-board>/<NewBoard>/`。
+2. 编写 `boards/<new-board>/README.md`，记录板卡规格、下单复核清单与关键电路说明。
+3. 原理图与 PCB 设计直接沿用 `standards/component-library.md` 与 `standards/design-rules.md`；在 Codex 会话中会自动通过 `AGENTS.md` 加载这些要求。
+4. 完成保存重载与原生 DRC 校验后，将导出文档归档到 `boards/<new-board>/docs/`，更新本文件第 2 节的板卡索引，然后提交 Git。

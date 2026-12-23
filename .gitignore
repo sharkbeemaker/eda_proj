@@ -5,6 +5,7 @@
 # EasyEDA auto-backups & redundant source archives
 *_backup/
 *-source.zip
+*.epro2
 
 # Scratch DRC / inspection artifacts
 PCB1-DRC*.csv
